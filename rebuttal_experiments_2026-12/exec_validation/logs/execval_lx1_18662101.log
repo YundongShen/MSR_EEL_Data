@@ -1,0 +1,15 @@
+===== lenient shard 1   job 18662101   node node094   Thu Dec 10 00:46:59 CET 2026
+12 tasks to run (0 already done), workers=2
+00:47:49 {"instance_id": "django__django-13952", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 4.3, "error": null}
+00:47:52 {"instance_id": "astropy__astropy-13417", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 11.8, "error": null}
+00:48:39 {"instance_id": "django__django-15814", "applied": true, "f2p_all_pass": true, "resolved": true, "test_s": 7.1, "error": null}
+00:50:00 {"instance_id": "pydata__xarray-6804", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 8.7, "error": null}
+00:50:55 {"instance_id": "matplotlib__matplotlib-19743", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 108.1, "error": null}
+00:53:41 {"instance_id": "scikit-learn__scikit-learn-10427", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 174.6, "error": null}
+00:54:26 {"instance_id": "sphinx-doc__sphinx-8863", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 12.1, "error": null}
+00:55:01 {"instance_id": "sympy__sympy-12428", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 3.0, "error": null}
+00:55:39 {"instance_id": "sympy__sympy-15151", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 5.9, "error": null}
+00:55:52 {"instance_id": "scikit-learn__scikit-learn-15094", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 252.3, "error": null}
+00:56:30 {"instance_id": "sympy__sympy-20442", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 4.2, "error": null}
+00:56:54 {"instance_id": "sympy__sympy-18200", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 44.2, "error": null}
+Done Thu Dec 10 00:56:54 CET 2026

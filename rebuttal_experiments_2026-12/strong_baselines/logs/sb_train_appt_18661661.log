@@ -1,0 +1,13 @@
+===== job 18661661 node node094 modes appt pilot 0 Wed Dec  9 23:08:52 CET 2026
+===== appt Wed Dec  9 23:08:52 CET 2026
+23:08:56 train: 1833 issues, retained 7573, Tier-3 986, issues with Tier-3 581
+23:08:58 val: 229 issues, retained 788, Tier-3 128, issues with Tier-3 80
+23:09:05 appt: train 8559 (retained 7573), val 916
+Token indices sequence length is longer than the specified maximum sequence length for this model (685 > 512). Running this sequence through the model will result in indexing errors
+23:16:27 appt epoch 1 train_loss 0.3609 val_loss 0.4196
+23:23:48 appt epoch 2 train_loss 0.3583 val_loss 0.4074
+23:31:09 appt epoch 3 train_loss 0.3587 val_loss 0.4151
+23:38:31 appt epoch 4 train_loss 0.3585 val_loss 0.4081
+23:39:29 [appt] TEST n=82 nDCG@k=0.1051 T1-Recall=0.1183 T2-Recall=0.0960 PSR=0.2561
+23:39:29 meta {"best_epoch": 2, "best_val_loss": 0.4074023191585291, "seconds": 1831}
+Done Wed Dec  9 23:39:31 CET 2026

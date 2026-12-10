@@ -1,0 +1,104 @@
+===== job 18661467 node node082 modes ce_full,coderanker,appt,tian20,quatrain pilot 1 Wed Dec  9 23:06:15 CET 2026
+===== ce_full Wed Dec  9 23:06:15 CET 2026
+23:06:22 train: 60 issues, retained 217, Tier-3 27, issues with Tier-3 21
+23:06:24 val: 30 issues, retained 84, Tier-3 12, issues with Tier-3 8
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at microsoft/unixcoder-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+23:06:33 ce_full: train groups/epoch 217, val groups 84, steps 28
+23:06:48 ce_full epoch 1 train_loss 1.0327 val_loss 0.9130
+23:06:48 [ce_full_pilot] TEST n=3 nDCG@k=0.5028 T1-Recall=0.8000 T2-Recall=0.2500 PSR=0.0000
+23:06:48 meta {"best_epoch": 1, "best_val_loss": 0.9129570382203729, "max_length": 1024, "seconds": 24}
+===== coderanker Wed Dec  9 23:06:50 CET 2026
+23:06:55 train: 60 issues, retained 217, Tier-3 27, issues with Tier-3 21
+23:06:56 val: 30 issues, retained 84, Tier-3 12, issues with Tier-3 8
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at microsoft/codebert-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+23:07:04 coderanker: train examples 895 per class [217, 27, 651], class weights [1.375, 11.049, 0.458]
+23:07:10 coderanker epoch 1 train_loss 1.1157 val_loss 1.2081
+23:07:10 [coderanker_pilot] TEST n=3 nDCG@k=0.2634 T1-Recall=0.1000 T2-Recall=0.3125 PSR=0.6667
+23:07:10 meta {"best_epoch": 1, "best_val_loss": 1.2081108422114932, "class_counts": [217, 27, 651], "seconds": 14}
+===== appt Wed Dec  9 23:07:11 CET 2026
+23:07:16 train: 60 issues, retained 217, Tier-3 27, issues with Tier-3 21
+23:07:18 val: 30 issues, retained 84, Tier-3 12, issues with Tier-3 8
+23:07:25 appt: train 244 (retained 217), val 96
+Token indices sequence length is longer than the specified maximum sequence length for this model (569 > 512). Running this sequence through the model will result in indexing errors
+23:07:29 appt epoch 1 train_loss 0.4315 val_loss 0.3791
+23:07:30 [appt_pilot] TEST n=3 nDCG@k=0.2669 T1-Recall=0.7000 T2-Recall=0.0000 PSR=0.0000
+23:07:30 meta {"best_epoch": 1, "best_val_loss": 0.37910276154677075, "seconds": 12}
+===== tian20 Wed Dec  9 23:07:31 CET 2026
+23:07:36 train: 60 issues, retained 217, Tier-3 27, issues with Tier-3 21
+23:07:37 val: 30 issues, retained 84, Tier-3 12, issues with Tier-3 8
+23:07:46 tian20: 244 training hunks, feature dim 2050
+23:07:48 [tian20_pilot] TEST n=3 nDCG@k=0.1381 T1-Recall=0.3000 T2-Recall=0.1250 PSR=0.0000
+23:07:48 meta {"train_accuracy": 0.9713114500045776, "n_train": 244, "seconds": 11}
+===== quatrain Wed Dec  9 23:07:49 CET 2026
+23:07:54 train: 60 issues, retained 217, Tier-3 27, issues with Tier-3 21
+23:07:55 val: 30 issues, retained 84, Tier-3 12, issues with Tier-3 8
+Traceback (most recent call last):
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/convert_slow_tokenizer.py", line 1496, in extract_vocab_merges_from_model
+    from tiktoken.load import load_tiktoken_bpe
+ModuleNotFoundError: No module named 'tiktoken'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/convert_slow_tokenizer.py", line 1636, in convert_slow_tokenizer
+    ).converted()
+      ^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/convert_slow_tokenizer.py", line 1533, in converted
+    tokenizer = self.tokenizer()
+                ^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/convert_slow_tokenizer.py", line 1526, in tokenizer
+    vocab_scores, merges = self.extract_vocab_merges_from_model(self.vocab_file)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/convert_slow_tokenizer.py", line 1498, in extract_vocab_merges_from_model
+    raise ValueError(
+ValueError: `tiktoken` is required to read a `tiktoken` file. Install it with `pip install tiktoken`.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2272, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/models/t5/tokenization_t5_fast.py", line 119, in __init__
+    super().__init__(
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/tokenization_utils_fast.py", line 138, in __init__
+    fast_tokenizer = convert_slow_tokenizer(self, from_tiktoken=True)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/convert_slow_tokenizer.py", line 1638, in convert_slow_tokenizer
+    raise ValueError(
+ValueError: Converting from Tiktoken failed, if a converter for SentencePiece is available, provide a model path with a SentencePiece tokenizer.model file.Currently available slow->fast convertors: ['AlbertTokenizer', 'BartTokenizer', 'BarthezTokenizer', 'BertTokenizer', 'BigBirdTokenizer', 'BlenderbotTokenizer', 'CamembertTokenizer', 'CLIPTokenizer', 'CodeGenTokenizer', 'ConvBertTokenizer', 'DebertaTokenizer', 'DebertaV2Tokenizer', 'DistilBertTokenizer', 'DPRReaderTokenizer', 'DPRQuestionEncoderTokenizer', 'DPRContextEncoderTokenizer', 'ElectraTokenizer', 'FNetTokenizer', 'FunnelTokenizer', 'GPT2Tokenizer', 'HerbertTokenizer', 'LayoutLMTokenizer', 'LayoutLMv2Tokenizer', 'LayoutLMv3Tokenizer', 'LayoutXLMTokenizer', 'LongformerTokenizer', 'LEDTokenizer', 'LxmertTokenizer', 'MarkupLMTokenizer', 'MBartTokenizer', 'MBart50Tokenizer', 'MPNetTokenizer', 'MobileBertTokenizer', 'MvpTokenizer', 'NllbTokenizer', 'OpenAIGPTTokenizer', 'PegasusTokenizer', 'Qwen2Tokenizer', 'RealmTokenizer', 'ReformerTokenizer', 'RemBertTokenizer', 'RetriBertTokenizer', 'RobertaTokenizer', 'RoFormerTokenizer', 'SeamlessM4TTokenizer', 'SqueezeBertTokenizer', 'T5Tokenizer', 'UdopTokenizer', 'WhisperTokenizer', 'XLMRobertaTokenizer', 'XLNetTokenizer', 'SplinterTokenizer', 'XGLMTokenizer', 'LlamaTokenizer', 'CodeLlamaTokenizer', 'GemmaTokenizer', 'Phi3Tokenizer']
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/strong_baselines/train_baselines.py", line 517, in <module>
+    main()
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/strong_baselines/train_baselines.py", line 509, in main
+    vals, meta = {"ce_full": run_ce_full, "coderanker": run_coderanker, "appt": run_appt, "tian20": run_tian20,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/strong_baselines/train_baselines.py", line 461, in run_quatrain
+    desc = describe([it["hunk"] for _, it, _ in train + val] + [c["hunk"] for _, c in tests])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/strong_baselines/train_baselines.py", line 439, in describe
+    tok = AutoTokenizer.from_pretrained(name)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 940, in from_pretrained
+    return tokenizer_class_fast.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2032, in from_pretrained
+    return cls._from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2273, in _from_pretrained
+    except import_protobuf_decode_error():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/proj/test_extender/ICLR/EditBoundaryDetection/gpu_env312/lib64/python3.12/site-packages/transformers/tokenization_utils_base.py", line 87, in import_protobuf_decode_error
+    raise ImportError(PROTOBUF_IMPORT_ERROR.format(error_message))
+ImportError: 
+ requires the protobuf library but it was not found in your environment. Checkout the instructions on the
+installation page of its repo: https://github.com/protocolbuffers/protobuf/tree/master/python#installation and follow the ones
+that match your environment. Please note that you may need to restart your runtime after installation.
+
+MODE quatrain FAILED
+Done Wed Dec  9 23:08:00 CET 2026

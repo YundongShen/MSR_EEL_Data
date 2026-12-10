@@ -1,0 +1,56 @@
+===== pilot   job 18660766   node node045   Wed Dec  9 20:55:30 CET 2026
+scratch /scratch/local/execval_18660766
+/dev/mapper/vg_scratch-lv_scratch   14T   99G   14T   1% /scratch/local
+16
+              total        used        free      shared  buff/cache   available
+Mem:           1007         142         253           1         611         857
+--- network from compute node
+200  https://pypi.org/simple/swebench/
+200  https://huggingface.co/api/datasets/princeton-nlp/SWE-bench
+200  https://auth.docker.io/token
+docker-ratelimit-source: 130.236.103.149
+ratelimit-limit: 100;w=3600
+ratelimit-remaining: 100;w=3600
+--- venv + swebench
+swebench 4.1.0
+--- prepare tasks
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating dev split:   0%|          | 0/225 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 225/225 [00:00<00:00, 3981.70 examples/s]
+Generating test split:   0%|          | 0/2294 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 2294/2294 [00:00<00:00, 22290.44 examples/s]
+Generating train split:   0%|          | 0/19008 [00:00<?, ? examples/s]Generating train split:   5%|▌         | 1000/19008 [00:00<00:02, 8987.71 examples/s]Generating train split:  26%|██▋       | 5000/19008 [00:00<00:01, 12292.10 examples/s]Generating train split:  68%|██████▊   | 13000/19008 [00:00<00:00, 24672.04 examples/s]Generating train split: 100%|██████████| 19008/19008 [00:00<00:00, 23676.34 examples/s]
+SWE-bench test split @ e48e2bd: 2294 instances
+released generations: 2291 records
+genuine file, structure of first record: {"id": "str", "source": "str", "repo": "str", "created_at": "str", "source_files": {"astropy/wcs/wcsapi/fitswcs.py": "str"}, "meta": {"base_commit": "str", "problem_statement": "str", "gold_patch": "str", "fail_to_pass": ["str"]}, "generation": {"model": "str", "provider": "str", "temperature": "float", "max_tokens": "int", "system_prompt": "str", "raw_response": "str", "extracted_diff": "str", "modified_files": {"astropy/wcs/wcsapi/fitswcs.py": "str"}, "sr_blocks_found": "int", "sr_blocks_applied": "int"}, "annotations": {"tier3_hunks": [], "has_scope_creep": "bool"}, "instance_id": "str", "tier3_hunks": []}
+genuine patch key: extracted_diff
+genuine generations: 2291 records
+tasks by split|patch|genuine_same|in_swebench:
+  test|empty|False|True: 3
+  test|empty|None|True: 29
+  test|patch|False|True: 133
+  test|patch|True|True: 64
+  train|empty|False|True: 51
+  train|empty|None|True: 216
+  train|patch|False|True: 1401
+  train|patch|True|True: 165
+  val|empty|False|True: 12
+  val|empty|None|True: 30
+  val|patch|False|True: 171
+  val|patch|True|True: 16
+--- pilot ids: django__django-10531,sympy__sympy-11870,scikit-learn__scikit-learn-10427
+3 tasks to run (0 already done), workers=3
+20:55:58 {"instance_id": "scikit-learn__scikit-learn-10427", "applied": null, "f2p_all_pass": null, "resolved": null, "test_s": null, "error": "sandbox_build_failed: WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter\nFATAL:   Unable to create build: failed to create build parent dir: stat /scratch/local/execval_18660766/sb: no such file or directory\n"}
+20:55:58 {"instance_id": "sympy__sympy-11870", "applied": null, "f2p_all_pass": null, "resolved": null, "test_s": null, "error": "sandbox_build_failed: WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter\nFATAL:   Unable to create build: failed to create build parent dir: stat /scratch/local/execval_18660766/sb: no such file or directory\n"}
+20:55:59 {"instance_id": "django__django-10531", "applied": null, "f2p_all_pass": null, "resolved": null, "test_s": null, "error": "sandbox_build_failed: WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter\nFATAL:   Unable to create build: failed to create build parent dir: stat /scratch/local/execval_18660766/sb: no such file or directory\n"}
+--- pilot summary
+group    issues build/err env_bad  valid  applied  F2P all pass  resolved
+all           3         3       0      0               -               -               -
+False         3         3       0      0               -               -               -
+gold runs: 0  gold resolved: 0
+ERROR scikit-learn__scikit-learn-10427 sandbox_build_failed: WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter | FATAL:   Unable to create build: failed to create build parent dir: stat /scratch/local/execval_18660766/sb: no such file or directory | 
+ERROR sympy__sympy-11870 sandbox_build_failed: WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter | FATAL:   Unable to create build: failed to create build parent dir: stat /scratch/local/execval_18660766/sb: no such file or directory | 
+ERROR django__django-10531 sandbox_build_failed: WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter | FATAL:   Unable to create build: failed to create build parent dir: stat /scratch/local/execval_18660766/sb: no such file or directory | 
+--- per-run results
+{"instance_id": "scikit-learn__scikit-learn-10427", "repo": "scikit-learn/scikit-learn", "split": "test", "genuine_same": false, "n_merged_hunks": 5, "kind": "model", "error": "sandbox_build_failed: WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter\nFATAL:   Unable to create build: failed to create build parent dir: stat /scratch/local/execval_18660766/sb: no such file or directory\n", "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10427:latest"}
+{"instance_id": "sympy__sympy-11870", "repo": "sympy/sympy", "split": "test", "genuine_same": false, "n_merged_hunks": 3, "kind": "model", "error": "sandbox_build_failed: WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter\nFATAL:   Unable to create build: failed to create build parent dir: stat /scratch/local/execval_18660766/sb: no such file or directory\n", "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-11870:latest"}
+{"instance_id": "django__django-10531", "repo": "django/django", "split": "test", "genuine_same": false, "n_merged_hunks": 4, "kind": "model", "error": "sandbox_build_failed: WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter\nFATAL:   Unable to create build: failed to create build parent dir: stat /scratch/local/execval_18660766/sb: no such file or directory\n", "image": "swebench/sweb.eval.x86_64.django_1776_django-10531:latest"}
+Done Wed Dec  9 20:55:59 CET 2026

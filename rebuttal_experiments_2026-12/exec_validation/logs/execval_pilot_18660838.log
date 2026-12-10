@@ -1,0 +1,58 @@
+===== pilot   job 18660838   node node053   Wed Dec  9 20:58:04 CET 2026
+scratch /scratch/local/execval_18660838
+/dev/mapper/vg_scratch-lv_scratch   14T   99G   14T   1% /scratch/local
+16
+              total        used        free      shared  buff/cache   available
+Mem:           1007          49         356           0         601         951
+--- network from compute node
+200  https://pypi.org/simple/swebench/
+200  https://huggingface.co/api/datasets/princeton-nlp/SWE-bench
+200  https://auth.docker.io/token
+docker-ratelimit-source: 130.236.103.149
+ratelimit-limit: 100;w=3600
+ratelimit-remaining: 100;w=3600
+--- venv + swebench
+swebench 4.1.0
+--- prepare tasks
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+SWE-bench test split @ e48e2bd: 2294 instances
+released generations: 2291 records
+genuine file, structure of first record: {"id": "str", "source": "str", "repo": "str", "created_at": "str", "source_files": {"astropy/wcs/wcsapi/fitswcs.py": "str"}, "meta": {"base_commit": "str", "problem_statement": "str", "gold_patch": "str", "fail_to_pass": ["str"]}, "generation": {"model": "str", "provider": "str", "temperature": "float", "max_tokens": "int", "system_prompt": "str", "raw_response": "str", "extracted_diff": "str", "modified_files": {"astropy/wcs/wcsapi/fitswcs.py": "str"}, "sr_blocks_found": "int", "sr_blocks_applied": "int"}, "annotations": {"tier3_hunks": [], "has_scope_creep": "bool"}, "instance_id": "str", "tier3_hunks": []}
+genuine patch key: extracted_diff
+genuine generations: 2291 records
+changed-line comparison (non-empty released patches):
+  test  genuine_same=True  n=   64  same changed lines as genuine:    64  mean share of released lines in gold patch: 0.144 (100% in gold: 2)  genuine: 0.144
+  test  genuine_same=False n=  133  same changed lines as genuine:   114  mean share of released lines in gold patch: 0.279 (100% in gold: 10)  genuine: 0.280
+  all   genuine_same=True  n=  245  same changed lines as genuine:   245  mean share of released lines in gold patch: 0.175 (100% in gold: 11)  genuine: 0.175
+  all   genuine_same=False n= 1705  same changed lines as genuine:  1550  mean share of released lines in gold patch: 0.305 (100% in gold: 172)  genuine: 0.307
+tasks by split|patch|genuine_same|in_swebench:
+  test|empty|False|True: 3
+  test|empty|None|True: 29
+  test|patch|False|True: 133
+  test|patch|True|True: 64
+  train|empty|False|True: 51
+  train|empty|None|True: 216
+  train|patch|False|True: 1401
+  train|patch|True|True: 165
+  val|empty|False|True: 12
+  val|empty|None|True: 30
+  val|patch|False|True: 171
+  val|patch|True|True: 16
+--- pilot ids: django__django-10531,sympy__sympy-11870,scikit-learn__scikit-learn-10427
+3 tasks to run (0 already done), workers=3
+21:00:29 {"instance_id": "django__django-10531", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 47.4, "error": null}
+21:01:59 {"instance_id": "scikit-learn__scikit-learn-10427", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 164.4, "error": null}
+21:12:59 {"instance_id": "sympy__sympy-11870", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 3.5, "error": null}
+--- pilot summary
+group    issues build/err env_bad  valid  applied  F2P all pass  resolved
+all           3         0       0      3    3/3 (100.0%)      0/3 (0.0%)      0/3 (0.0%)
+False         3         0       0      3    3/3 (100.0%)      0/3 (0.0%)      0/3 (0.0%)
+gold runs: 3  gold resolved: 3
+--- per-run results
+{"instance_id": "django__django-10531", "repo": "django/django", "split": "test", "genuine_same": false, "n_merged_hunks": 4, "kind": "model", "applied": true, "apply_method": "git apply --verbose", "test_s": 47.4, "timed_out": false, "resolved": false, "f2p_success": 0, "f2p_failure": 6, "p2p_success": 397, "p2p_failure": 0, "f2p_all_pass": false, "image": "swebench/sweb.eval.x86_64.django_1776_django-10531:latest", "build_s": 31.6}
+{"instance_id": "django__django-10531", "repo": "django/django", "split": "test", "genuine_same": false, "n_merged_hunks": 4, "kind": "gold", "applied": true, "apply_method": "git apply --verbose", "test_s": 41.8, "timed_out": false, "resolved": true, "f2p_success": 6, "f2p_failure": 0, "p2p_success": 397, "p2p_failure": 0, "f2p_all_pass": true, "image": "swebench/sweb.eval.x86_64.django_1776_django-10531:latest"}
+{"instance_id": "scikit-learn__scikit-learn-10427", "repo": "scikit-learn/scikit-learn", "split": "test", "genuine_same": false, "n_merged_hunks": 5, "kind": "model", "applied": true, "apply_method": "git apply --verbose", "test_s": 164.4, "timed_out": false, "resolved": false, "f2p_success": 0, "f2p_failure": 24, "p2p_success": 0, "p2p_failure": 0, "f2p_all_pass": false, "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10427:latest", "build_s": 40.6}
+{"instance_id": "scikit-learn__scikit-learn-10427", "repo": "scikit-learn/scikit-learn", "split": "test", "genuine_same": false, "n_merged_hunks": 5, "kind": "gold", "applied": true, "apply_method": "git apply --verbose", "test_s": 5.5, "timed_out": false, "resolved": true, "f2p_success": 24, "f2p_failure": 0, "p2p_success": 0, "p2p_failure": 0, "f2p_all_pass": true, "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10427:latest"}
+{"instance_id": "sympy__sympy-11870", "repo": "sympy/sympy", "split": "test", "genuine_same": false, "n_merged_hunks": 3, "kind": "model", "applied": true, "apply_method": "git apply --verbose", "test_s": 3.5, "timed_out": false, "resolved": false, "f2p_success": 0, "f2p_failure": 1, "p2p_success": 0, "p2p_failure": 58, "f2p_all_pass": false, "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-11870:latest", "build_s": 28.8}
+{"instance_id": "sympy__sympy-11870", "repo": "sympy/sympy", "split": "test", "genuine_same": false, "n_merged_hunks": 3, "kind": "gold", "applied": true, "apply_method": "git apply --verbose", "test_s": 838.9, "timed_out": false, "resolved": true, "f2p_success": 1, "f2p_failure": 0, "p2p_success": 58, "p2p_failure": 0, "f2p_all_pass": true, "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-11870:latest"}
+Done Wed Dec  9 21:12:59 CET 2026

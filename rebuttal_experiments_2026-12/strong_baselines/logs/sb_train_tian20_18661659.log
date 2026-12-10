@@ -1,0 +1,8 @@
+===== job 18661659 node node094 modes tian20 pilot 0 Wed Dec  9 23:08:51 CET 2026
+===== tian20 Wed Dec  9 23:08:51 CET 2026
+23:08:55 train: 1833 issues, retained 7573, Tier-3 986, issues with Tier-3 581
+23:08:57 val: 229 issues, retained 788, Tier-3 128, issues with Tier-3 80
+23:11:43 tian20: 8559 training hunks, feature dim 2050
+23:12:03 [tian20] TEST n=82 nDCG@k=0.1051 T1-Recall=0.1308 T2-Recall=0.1289 PSR=0.4024
+23:12:03 meta {"train_accuracy": 0.9124897718429565, "n_train": 8559, "seconds": 186}
+Done Wed Dec  9 23:12:04 CET 2026

@@ -1,0 +1,25 @@
+{"instance_id": "matplotlib__matplotlib-25281", "sub": "sub_1", "mode": "none", "steps": ["import numbers"], "patch_md5": "7ca36ba5c274781c42452e0d087c0f0f"}
+{"instance_id": "matplotlib__matplotlib-25281", "sub": "sub_2", "mode": "none", "steps": ["import numbers"], "patch_md5": "fe5c5df27b3344dd9137b7fd9ff54a2e"}
+{"instance_id": "pytest-dev__pytest-5254", "sub": "sub_1", "mode": "none", "steps": ["rename skip_args->ignore_args"], "patch_md5": "0b094bb599fa2b5c583fab6a5f67e614"}
+{"instance_id": "django__django-12469", "sub": "sub_5", "mode": "none", "steps": ["import timezone"], "patch_md5": "80be017cdbbce231fe2e633b90758733"}
+{"instance_id": "django__django-12469", "sub": "sub_6", "mode": "none", "steps": ["import timezone"], "patch_md5": "17d293dda34eb421fbe5053a1f4318af"}
+{"instance_id": "django__django-15703", "sub": "sub_0", "mode": "none", "steps": ["import RemovedInDjango51Warning"], "patch_md5": "f969ff0ba4d449526cef12c4f09d6316"}
+{"instance_id": "django__django-15703", "sub": "sub_3", "mode": "none", "steps": ["import RemovedInDjango51Warning"], "patch_md5": "00c8a81d23376d0e1d4dc70b9e82b091"}
+{"instance_id": "pylint-dev__pylint-4492", "sub": "sub_7", "mode": "none", "steps": ["rename original_reporter->_load_reporters"], "patch_md5": "f326e0d51c4d847d69ef8e01c2092708"}
+{"instance_id": "scikit-learn__scikit-learn-12908", "sub": "sub_6", "mode": "none", "steps": ["rename drop_first->drop"], "patch_md5": "825e758c89368847be1e37c1463e3d77"}
+{"instance_id": "django__django-11612", "sub": "sub_2", "mode": "none", "steps": ["import strip_quotes"], "patch_md5": "a20ecb764d9aeb2e6118e2ce56d47691"}
+{"instance_id": "django__django-15969", "sub": "sub_3", "mode": "none", "steps": ["rename field_mappings->field_updates"], "patch_md5": "9c2daed79ca426912cc0cf772bd617bd"}
+{"instance_id": "django__django-11669", "sub": "sub_1", "mode": "none", "steps": ["import SimpleLazyObject"], "patch_md5": "beb7fa74797b333cb454ffeacdf4392a"}
+{"instance_id": "pylint-dev__pylint-5613", "sub": "sub_0", "mode": "none", "steps": ["import Optional"], "patch_md5": "e560242c8b55e291e8613f72e58a77d0"}
+{"instance_id": "pylint-dev__pylint-5613", "sub": "sub_1", "mode": "none", "steps": ["rename args->arguments"], "patch_md5": "1f352b68f2e256d8e94fd81c3af22581"}
+{"instance_id": "pytest-dev__pytest-8428", "sub": "sub_1", "mode": "none", "steps": ["import MARKED_FIXTURE", "import MARKED_FIXTURE"], "patch_md5": "8a9ceadcfaabfad2b50b5444c3e36774"}
+{"instance_id": "pytest-dev__pytest-8428", "sub": "sub_2", "mode": "none", "steps": ["import MARKED_FIXTURE", "import MARKED_FIXTURE"], "patch_md5": "097eb9698d253fd29b12fb0c8053631d"}
+{"instance_id": "pytest-dev__pytest-8428", "sub": "sub_3", "mode": "none", "steps": ["import MARKED_FIXTURE", "import MARKED_FIXTURE"], "patch_md5": "5c6eb5f67988148bc57373faa3819156"}
+{"instance_id": "pytest-dev__pytest-8428", "sub": "sub_4", "mode": "none", "steps": ["import MARKED_FIXTURE", "import MARKED_FIXTURE"], "patch_md5": "7529c928d3ebe7aef3315b8c6c1860e0"}
+{"instance_id": "sympy__sympy-12798", "sub": "sub_0", "mode": "none", "steps": ["import Polynomial"], "patch_md5": "389813fd467148427aec430663fab716"}
+{"instance_id": "scikit-learn__scikit-learn-9775", "sub": "sub_0", "mode": "none", "steps": ["import warnings"], "patch_md5": "f1e7456df1b640b18449b76754a8ed8c"}
+{"instance_id": "django__django-11630", "sub": "sub_0", "mode": "none", "steps": ["import settings"], "patch_md5": "885ed9f1536fe024bf4f904dec1f3355"}
+{"instance_id": "django__django-11630", "sub": "sub_1", "mode": "none", "steps": ["import settings"], "patch_md5": "60dbbd0ab43a6f722aeaf3b24f8e0854"}
+{"instance_id": "astropy__astropy-13398", "sub": "sub_4", "mode": "none", "steps": ["import AltAz", "import AltAz"], "patch_md5": "6294c9aa5e5f33f5109fa138612ad707"}
+{"instance_id": "django__django-16072", "sub": "sub_2", "mode": "none", "steps": ["import Field", "import Field"], "patch_md5": "78b1baca66be668778b069824b76fa91"}
+{"instance_id": "pylint-dev__pylint-4398", "sub": "sub_2", "mode": "none", "steps": ["rename fail_on_vals_val->enable_fail_on_messages"], "patch_md5": "eb4fb05d9ef679e8de92bf0c89d44640"}

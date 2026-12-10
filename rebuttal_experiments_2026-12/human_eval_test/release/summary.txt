@@ -1,0 +1,48 @@
+test-split labelled hunks: 74 in 20 issues (keep 34, drop 37, not certain 3 left out); matched to main-run candidates: exact diff 36, same changed lines 38
+issues with both keep and drop: 14 (52 hunks, 43 pairs)
+engineer label x dataset tier: {('drop', 'T1/T2'): 13, ('drop', 'T3'): 24, ('keep', 'T1/T2'): 26, ('keep', 'T3'): 8}
+
+method                               keep/drop agreement   PSR (mixed)   pairwise  nDCG@k
+EEL                                  61/71 = 0.859       9/14          0.814     0.774
+Cross-Encoder full input (ce_full)   59/71 = 0.831       8/14          0.744     0.703
+Cross-Encoder (Table V)              55/71 = 0.775       6/14          0.698     0.642
+CodeRanker                           55/71 = 0.775       6/14          0.698     0.654
+BM25                                 47/71 = 0.662       4/14          0.442     0.439
+CodeBERT                             49/71 = 0.690       3/14          0.488     0.412
+GraphCodeBERT                        51/71 = 0.718       4/14          0.558     0.456
+UniXCoder                            49/71 = 0.690       4/14          0.419     0.439
+CodeT5+                              53/71 = 0.746       5/14          0.628     0.510
+CodeSage (EEL inputs)                49/71 = 0.690       3/14          0.581     0.516
+REQ-only                             59/71 = 0.831       8/14          0.698     0.687
+LLM self-consistency (Qwen-32B)      53/71 = 0.746       2/14          0.512     0.555
+LLM judge full (Qwen-32B)            45/71 = 0.634       2/14          0.465     0.357
+LLM judge REQ (Qwen-32B)             49/71 = 0.690       3/14          0.512     0.451
+LLM verifier                         47/71 = 0.662       3/14          0.453     0.396
+LLM4PC                               45/71 = 0.634       2/14          0.407     0.364
+APPT                                 45/71 = 0.634       2/14          0.349     0.264
+Quatrain                             49/71 = 0.690       4/14          0.488     0.467
+Tian et al. 2020                     55/71 = 0.775       6/14          0.698     0.626
+Dataset label (T1/T2 above T3)       59/71 = 0.831       5/14          0.721     0.747
+Random ranking (expected)            0.686               0.263         0.501     0.440
+Format only (@@ function name = keep) 59/71 = 0.831       5/14          0.709     0.747
+
+Paired per hunk, EEL vs other (keep/drop call; exact two-sided sign test on discordant hunks):
+  Cross-Encoder full input (ce_full)   EEL right/other wrong  2  EEL wrong/other right  0  p=0.500
+  Cross-Encoder (Table V)              EEL right/other wrong  9  EEL wrong/other right  3  p=0.146
+  CodeRanker                           EEL right/other wrong  9  EEL wrong/other right  3  p=0.146
+  BM25                                 EEL right/other wrong 16  EEL wrong/other right  2  p=0.001
+  CodeBERT                             EEL right/other wrong 17  EEL wrong/other right  5  p=0.017
+  GraphCodeBERT                        EEL right/other wrong 17  EEL wrong/other right  7  p=0.064
+  UniXCoder                            EEL right/other wrong 16  EEL wrong/other right  4  p=0.012
+  CodeT5+                              EEL right/other wrong 14  EEL wrong/other right  6  p=0.115
+  CodeSage (EEL inputs)                EEL right/other wrong 14  EEL wrong/other right  2  p=0.004
+  REQ-only                             EEL right/other wrong  4  EEL wrong/other right  2  p=0.688
+  LLM self-consistency (Qwen-32B)      EEL right/other wrong 16  EEL wrong/other right  8  p=0.152
+  LLM judge full (Qwen-32B)            EEL right/other wrong 21  EEL wrong/other right  5  p=0.002
+  LLM judge REQ (Qwen-32B)             EEL right/other wrong 18  EEL wrong/other right  6  p=0.023
+  LLM verifier                         EEL right/other wrong 15  EEL wrong/other right  1  p=0.001
+  LLM4PC                               EEL right/other wrong 22  EEL wrong/other right  6  p=0.004
+  APPT                                 EEL right/other wrong 21  EEL wrong/other right  5  p=0.002
+  Quatrain                             EEL right/other wrong 16  EEL wrong/other right  4  p=0.012
+  Tian et al. 2020                     EEL right/other wrong 11  EEL wrong/other right  5  p=0.210
+  Dataset label (T1/T2 above T3)       EEL right/other wrong  6  EEL wrong/other right  4  p=0.754

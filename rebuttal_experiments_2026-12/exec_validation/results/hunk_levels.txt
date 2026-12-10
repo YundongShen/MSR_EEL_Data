@@ -1,0 +1,22 @@
+substituted hunks with ablation + reference run: 738 of 744 | informative 442 | location not needed by the tests 296 | hunks with adapted runs 176 (144 distinct adapted runs) | judged 744
+
+Informative locations (the tests need the maintainers' change there):
+all                                    n=442  H0  31.7%  H1  34.8%  >=1 flip  37.8%  H2(A)  58.4%  H2(A/B)  87.8%   [resolved as written  29.9%]
+  without verbatim copies              n=416  H0  27.4%  H1  30.8%  >=1 flip  33.9%  H2(A)  55.8%  H2(A/B)  87.0%   [resolved as written  25.5%]
+  tier 1                               n=197  H0  34.0%  H1  36.0%  >=1 flip  39.1%  H2(A)  61.4%  H2(A/B)  88.8%   [resolved as written  32.5%]
+  tier 2                               n=245  H0  29.8%  H1  33.9%  >=1 flip  36.7%  H2(A)  55.9%  H2(A/B)  86.9%   [resolved as written  27.8%]
+  sample 0 (released run)              n=135  H0  41.5%  H1  43.0%  >=1 flip  46.7%  H2(A)  70.4%  H2(A/B)  96.3%   [resolved as written  38.5%]
+  samples 1-5                          n=307  H0  27.4%  H1  31.3%  >=1 flip  33.9%  H2(A)  53.1%  H2(A/B)  84.0%   [resolved as written  26.1%]
+  verbatim copies only                 n=26   H0 100.0%  H1 100.0%  >=1 flip 100.0%  H2(A) 100.0%  H2(A/B) 100.0%   [resolved as written 100.0%]
+
+By reference location (381; several samples may edit the same one), any sample's hunk:  H0 36.0%  H1 38.1%  >=1 flip 41.2%  H2(A) 62.7%
+By issue (200), at least one retained hunk:  H0 48.5%  H1 51.0%  >=1 flip 54.5%  H2(A) 77.5%
+
+Locations the tests do not need (296): judged A 157, A/B 224
+
+Judge check on informative hunks (test outcome H1 x judge label):
+  tests pass (154): A 117 (76%)  B 21 (14%)  C 16 (10%)
+  tests fail (288): A 104 (36%)  B 130 (45%)  C 54 (19%)
+  verbatim copies of the reference hunk: {'A': 78, 'C': 13, 'B': 1}
+
+adaptation steps in the hunks that pass only after adaptation: {'import': 9, 'rename': 2, 'companions': 7}

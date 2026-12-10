@@ -1,0 +1,49 @@
+
+A  Table XI: median vote vs label
+  Tier                 Hunks  Agree Disagree Left out  Agreement
+  T1 (retained)           37   29.0      8.0        0     78.4%
+  T2 (retained)           49   36.0     13.0        0     73.5%
+  T3 (not retained)       65   44.0     21.0        0     67.7%
+  Total                  151  109.0     42.0        0     72.2%
+
+B  median vote vs label, hunks with a 'not certain' median left out
+  Tier                 Hunks  Agree Disagree Left out  Agreement
+  T1 (retained)           37   26.0      8.0        3     76.5%
+  T2 (retained)           49   35.0     13.0        1     72.9%
+  T3 (not retained)       65   44.0     17.0        4     72.1%
+  Total                  151  105.0     38.0        8     73.4%
+
+C  one maintainer: each engineer alone vs label, mean over the 3 engineers
+  Tier                 Hunks  Agree Disagree Left out  Agreement
+  T1 (retained)           37   28.7      8.3        0     77.5%
+  T2 (retained)           49   37.3     11.7        0     76.2%
+  T3 (not retained)       65   47.7     17.3        0     73.3%
+  Total                  151  113.7     37.3        0     75.3%
+
+C' one maintainer, 'not certain' votes left out
+  Tier                 Hunks  Agree Disagree Left out  Agreement
+  T1 (retained)           37   25.7      8.3        3     75.5%
+  T2 (retained)           49   35.7     12.3        1     74.3%
+  T3 (not retained)       65   49.7     14.3        1     77.6%
+  Total                  151  111.0     35.0        5     76.0%
+
+D  at least one engineer makes the label's call
+  Tier                 Hunks  Agree Disagree Left out  Agreement
+  T1 (retained)           37   29.0      8.0        0     78.4%
+  T2 (retained)           49   44.0      5.0        0     89.8%
+  T3 (not retained)       65   59.0      6.0        0     90.8%
+  Total                  151  132.0     19.0        0     87.4%
+
+Engineer vs engineer (same hunk): same keep/remove call 85.9% of 453 pairs; without 'not certain' votes 87.3% of 425 pairs
+Label vs engineer (same hunk):    75.3% of 453; without 'not certain' 76.0%
+Cohen kappa, label vs median call: 0.433; Fleiss kappa among the 3 engineers (keep/remove): 0.714
+vote patterns by tier:
+  T1 (retained)        {(2, 2, 2): 25, (0, 0, 0): 8, (1, 1, 1): 3, (2, 2, 0): 1}
+  T2 (retained)        {(2, 2, 2): 31, (2, 0, 0): 6, (0, 0, 0): 5, (2, 2, 0): 4, (1, 0, 0): 2, (1, 1, 1): 1}
+  T3 (not retained)    {(0, 0, 0): 40, (2, 2, 0): 12, (2, 2, 2): 5, (2, 0, 0): 4, (1, 1, 0): 3, (1, 1, 1): 1}
+
+Reference points (keep rate of the labels 0.570):
+  A median          label 72.2%   chance 51.0%
+  C one maintainer  label 75.3%   chance 50.7%   one engineer vs another (ceiling) 85.9%
+  D >=1 engineer    label 87.4%   chance 61.2%   one engineer vs >=1 of the other two (ceiling, 2 instead of 3 judges) 92.9%
+T1 disagreements are unanimous: 8 of 8 | T2/T3 disagreements with a split vote: 23 of 34

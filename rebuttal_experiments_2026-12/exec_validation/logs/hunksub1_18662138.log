@@ -1,0 +1,27 @@
+===== hunksub hunksub_1   job 18662138   node node094   Thu Dec 10 01:04:45 CET 2026
+24 issues, 200 variants (0 done), workers=2
+01:07:06 astropy__astropy-13032 variants 8, sub F2P pass 3/4
+01:07:57 astropy__astropy-13234 variants 7, sub F2P pass 0/3
+01:08:00 django__django-11999 variants 3, sub F2P pass 1/1
+01:08:57 django__django-12039 variants 5, sub F2P pass 2/2
+01:10:08 django__django-14385 variants 5, sub F2P pass 0/3
+01:10:41 django__django-11772 variants 3, sub F2P pass 0/1
+01:10:59 django__django-14453 variants 3, sub F2P pass 0/1
+01:11:33 django__django-15467 variants 3, sub F2P pass 1/1
+01:14:19 django__django-16379 variants 3, sub F2P pass 1/1
+01:15:26 matplotlib__matplotlib-24970 variants 3, sub F2P pass 1/1
+01:22:28 matplotlib__matplotlib-25779 variants 4, sub F2P pass 1/2
+01:22:38 matplotlib__matplotlib-25281 variants 5, sub F2P pass 0/3
+01:23:32 pallets__flask-4160 variants 9, sub F2P pass 2/4
+01:24:21 pytest-dev__pytest-5495 variants 3, sub F2P pass 0/1
+01:24:30 pytest-dev__pytest-5254 variants 11, sub F2P pass 1/5
+01:26:05 pytest-dev__pytest-9956 variants 10, sub F2P pass 3/5
+01:31:19 scikit-learn__scikit-learn-15094 variants 3, sub F2P pass 0/1
+01:31:51 scikit-learn__scikit-learn-13910 variants 7, sub F2P pass 1/3
+01:37:24 sympy__sympy-12108 variants 83, sub F2P pass 41/44
+02:03:08 sympy__sympy-12529 variants 5, sub F2P pass 0/2
+02:05:17 sympy__sympy-17809 variants 7, sub F2P pass 2/3
+02:08:14 sympy__sympy-18200 variants 4, sub F2P pass 0/2
+02:08:32 sympy__sympy-15678 variants 3, sub F2P pass 0/1
+02:09:00 sympy__sympy-21627 variants 3, sub F2P pass 0/1
+Done Thu Dec 10 02:09:01 CET 2026

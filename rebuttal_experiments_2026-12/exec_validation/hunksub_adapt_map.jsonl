@@ -1,0 +1,176 @@
+{"instance_id": "sympy__sympy-18033", "sub": "sub_62", "mode": "all", "steps": ["companions 16"], "patch_md5": "ed61e5d12b72038295d359b27aa938bd"}
+{"instance_id": "sympy__sympy-18033", "sub": "sub_75", "mode": "all", "steps": ["companions 16"], "patch_md5": "5e8af10384bf6da65dc18239d33f01cb"}
+{"instance_id": "sympy__sympy-18033", "sub": "sub_77", "mode": "all", "steps": ["companions 16"], "patch_md5": "5e8af10384bf6da65dc18239d33f01cb"}
+{"instance_id": "sympy__sympy-18033", "sub": "sub_78", "mode": "all", "steps": ["companions 16"], "patch_md5": "5e8af10384bf6da65dc18239d33f01cb"}
+{"instance_id": "sympy__sympy-18033", "sub": "sub_79", "mode": "all", "steps": ["companions 16"], "patch_md5": "ed61e5d12b72038295d359b27aa938bd"}
+{"instance_id": "sympy__sympy-18033", "sub": "sub_80", "mode": "all", "steps": ["companions 15"], "patch_md5": "92f26892b5f198f1f3719cbf4d666526"}
+{"instance_id": "sympy__sympy-18033", "sub": "sub_83", "mode": "all", "steps": ["companions 16"], "patch_md5": "5e8af10384bf6da65dc18239d33f01cb"}
+{"instance_id": "sympy__sympy-18033", "sub": "sub_85", "mode": "all", "steps": ["companions 16"], "patch_md5": "50455781010dc992fb2305ec41df4486"}
+{"instance_id": "sympy__sympy-18033", "sub": "sub_86", "mode": "all", "steps": ["companions 16"], "patch_md5": "ed61e5d12b72038295d359b27aa938bd"}
+{"instance_id": "astropy__astropy-13234", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "aeb4a8add3a9ee50cb25190907a694e2"}
+{"instance_id": "astropy__astropy-13234", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "aeb4a8add3a9ee50cb25190907a694e2"}
+{"instance_id": "django__django-14385", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "78483584fdc763d5de35744fccd319e9"}
+{"instance_id": "django__django-14385", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "78483584fdc763d5de35744fccd319e9"}
+{"instance_id": "matplotlib__matplotlib-25281", "sub": "sub_1", "mode": "all", "steps": ["import numbers"], "patch_md5": "7ca36ba5c274781c42452e0d087c0f0f"}
+{"instance_id": "matplotlib__matplotlib-25281", "sub": "sub_2", "mode": "all", "steps": ["import numbers"], "patch_md5": "fe5c5df27b3344dd9137b7fd9ff54a2e"}
+{"instance_id": "pallets__flask-4160", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "44b0f2afd093c76af1a95866ed2423ac"}
+{"instance_id": "pytest-dev__pytest-5254", "sub": "sub_1", "mode": "all", "steps": ["companions 2"], "patch_md5": "bb3a626240e2ee8f254754cf017fb025"}
+{"instance_id": "pytest-dev__pytest-5254", "sub": "sub_2", "mode": "all", "steps": ["companions 2"], "patch_md5": "bb3a626240e2ee8f254754cf017fb025"}
+{"instance_id": "scikit-learn__scikit-learn-13910", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "9dcdc2f41520d718324dbe7f3a543299"}
+{"instance_id": "scikit-learn__scikit-learn-15094", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "483854ddbaf57c7d2ba2d2a450bd1ebf"}
+{"instance_id": "sympy__sympy-12108", "sub": "sub_34", "mode": "all", "steps": ["companions 15"], "patch_md5": "2ce48f515ccf4e50406d759182ddfe54"}
+{"instance_id": "sympy__sympy-12529", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "5bac37041558932e5da786d85290af18"}
+{"instance_id": "sympy__sympy-12529", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "5bac37041558932e5da786d85290af18"}
+{"instance_id": "django__django-12469", "sub": "sub_1", "mode": "all", "steps": ["companions 2"], "patch_md5": "d85a6b318b2d400f50f111560ce25ffc"}
+{"instance_id": "django__django-12469", "sub": "sub_2", "mode": "all", "steps": ["companions 2"], "patch_md5": "d85a6b318b2d400f50f111560ce25ffc"}
+{"instance_id": "django__django-12469", "sub": "sub_5", "mode": "all", "steps": ["companions 1", "import timezone"], "patch_md5": "ae5cde0fd3af68b783a52c3530b3bde3"}
+{"instance_id": "django__django-12469", "sub": "sub_6", "mode": "all", "steps": ["companions 2"], "patch_md5": "d85a6b318b2d400f50f111560ce25ffc"}
+{"instance_id": "django__django-12821", "sub": "sub_3", "mode": "all", "steps": ["companions 1"], "patch_md5": "6bc5b9d5a28d859124b01a5710f4c590"}
+{"instance_id": "django__django-13097", "sub": "sub_0", "mode": "all", "steps": ["companions 2"], "patch_md5": "c48be46e3e063040ddf8f5f7c0c774f3"}
+{"instance_id": "django__django-13097", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "55ebab196a01ed913c6fa4382e075051"}
+{"instance_id": "django__django-13097", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "55ebab196a01ed913c6fa4382e075051"}
+{"instance_id": "django__django-13097", "sub": "sub_3", "mode": "all", "steps": ["companions 2"], "patch_md5": "5e1b3eb011a52fd0213c4c2458c35fe2"}
+{"instance_id": "django__django-13220", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "7b0696226a4477008d9ad287f3fb9874"}
+{"instance_id": "django__django-13097", "sub": "sub_4", "mode": "all", "steps": ["companions 2"], "patch_md5": "c48be46e3e063040ddf8f5f7c0c774f3"}
+{"instance_id": "django__django-13220", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "7b0696226a4477008d9ad287f3fb9874"}
+{"instance_id": "django__django-13097", "sub": "sub_5", "mode": "all", "steps": ["companions 2"], "patch_md5": "5e1b3eb011a52fd0213c4c2458c35fe2"}
+{"instance_id": "django__django-13097", "sub": "sub_6", "mode": "all", "steps": ["companions 2"], "patch_md5": "c48be46e3e063040ddf8f5f7c0c774f3"}
+{"instance_id": "django__django-13097", "sub": "sub_7", "mode": "all", "steps": ["companions 2"], "patch_md5": "5e1b3eb011a52fd0213c4c2458c35fe2"}
+{"instance_id": "django__django-15703", "sub": "sub_0", "mode": "all", "steps": ["companions 1", "import RemovedInDjango51Warning"], "patch_md5": "10059b3d1218d479e1aa77967d7e9297"}
+{"instance_id": "django__django-15703", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "15644f8dc6359b7dc26a0eb8efa20c27"}
+{"instance_id": "django__django-15703", "sub": "sub_3", "mode": "all", "steps": ["companions 1", "import RemovedInDjango51Warning"], "patch_md5": "6ee24ace91062e84137675bdfc65876b"}
+{"instance_id": "pylint-dev__pylint-4492", "sub": "sub_0", "mode": "all", "steps": ["companions 3"], "patch_md5": "a69fa50b1254cc5988377babd9ac6fd6"}
+{"instance_id": "pylint-dev__pylint-4492", "sub": "sub_2", "mode": "all", "steps": ["companions 2"], "patch_md5": "617c498395b5988814d656345721b8c9"}
+{"instance_id": "pylint-dev__pylint-4492", "sub": "sub_3", "mode": "all", "steps": ["companions 3"], "patch_md5": "a69fa50b1254cc5988377babd9ac6fd6"}
+{"instance_id": "pylint-dev__pylint-4492", "sub": "sub_4", "mode": "all", "steps": ["companions 3"], "patch_md5": "a69fa50b1254cc5988377babd9ac6fd6"}
+{"instance_id": "pylint-dev__pylint-4492", "sub": "sub_5", "mode": "all", "steps": ["companions 2"], "patch_md5": "617c498395b5988814d656345721b8c9"}
+{"instance_id": "pylint-dev__pylint-4492", "sub": "sub_7", "mode": "all", "steps": ["rename original_reporter->_load_reporters", "companions 2"], "patch_md5": "939458cc7dfcad46dd97a9f2ceec9d04"}
+{"instance_id": "scikit-learn__scikit-learn-10777", "sub": "sub_0", "mode": "all", "steps": ["companions 3"], "patch_md5": "1cc0d4a35688c4e64afb3b7617d61683"}
+{"instance_id": "scikit-learn__scikit-learn-10777", "sub": "sub_1", "mode": "all", "steps": ["companions 3"], "patch_md5": "1cc0d4a35688c4e64afb3b7617d61683"}
+{"instance_id": "scikit-learn__scikit-learn-10777", "sub": "sub_2", "mode": "all", "steps": ["companions 3"], "patch_md5": "1cc0d4a35688c4e64afb3b7617d61683"}
+{"instance_id": "scikit-learn__scikit-learn-10777", "sub": "sub_3", "mode": "all", "steps": ["companions 3"], "patch_md5": "1cc0d4a35688c4e64afb3b7617d61683"}
+{"instance_id": "scikit-learn__scikit-learn-12908", "sub": "sub_6", "mode": "all", "steps": ["rename drop_first->drop", "companions 4"], "patch_md5": "083d8eee5c07ed7ff926ddb604eeabcb"}
+{"instance_id": "scikit-learn__scikit-learn-12908", "sub": "sub_9", "mode": "all", "steps": ["companions 4"], "patch_md5": "02241e4991af1ad9fccd7870cedf9ad0"}
+{"instance_id": "scikit-learn__scikit-learn-12908", "sub": "sub_10", "mode": "all", "steps": ["companions 4"], "patch_md5": "04bd4409ea6691526a926d837a4bc3a0"}
+{"instance_id": "scikit-learn__scikit-learn-12908", "sub": "sub_11", "mode": "all", "steps": ["companions 4"], "patch_md5": "02241e4991af1ad9fccd7870cedf9ad0"}
+{"instance_id": "scikit-learn__scikit-learn-12908", "sub": "sub_13", "mode": "all", "steps": ["companions 4"], "patch_md5": "04bd4409ea6691526a926d837a4bc3a0"}
+{"instance_id": "scikit-learn__scikit-learn-12908", "sub": "sub_16", "mode": "all", "steps": ["companions 3"], "patch_md5": "2228a938fe93774fa39ef863bfa4432b"}
+{"instance_id": "sympy__sympy-13173", "sub": "sub_1", "mode": "all", "steps": ["companions 2"], "patch_md5": "c93dad5f4152a795317c0411f17b64d2"}
+{"instance_id": "django__django-11612", "sub": "sub_2", "mode": "all", "steps": ["companions 2", "import strip_quotes"], "patch_md5": "b1f9ca3cd82c5c6d29b8f164a9e1e929"}
+{"instance_id": "matplotlib__matplotlib-23049", "sub": "sub_2", "mode": "all", "steps": ["companions 4"], "patch_md5": "752968a1224c564d8baa89e540e34307"}
+{"instance_id": "matplotlib__matplotlib-26479", "sub": "sub_0", "mode": "all", "steps": ["companions 2"], "patch_md5": "efb30e366424513edaeee493837e4f98"}
+{"instance_id": "scikit-learn__scikit-learn-11151", "sub": "sub_2", "mode": "all", "steps": ["companions 2"], "patch_md5": "bd7580959db127e873718f950882cc8a"}
+{"instance_id": "scikit-learn__scikit-learn-11391", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "8d2cede9d7dba1b81f2166e85548984d"}
+{"instance_id": "scikit-learn__scikit-learn-11391", "sub": "sub_3", "mode": "all", "steps": ["companions 1"], "patch_md5": "648708ecdf919accde19fc00f8939a9a"}
+{"instance_id": "scikit-learn__scikit-learn-7760", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "2eae99023972cc0066651be52cdf12db"}
+{"instance_id": "scikit-learn__scikit-learn-7760", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "2eae99023972cc0066651be52cdf12db"}
+{"instance_id": "scikit-learn__scikit-learn-7760", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "cdf4b51f068ce7793082c4019f33cae4"}
+{"instance_id": "sphinx-doc__sphinx-7748", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "dbbdaf00ef5e419b30786a7a6e69b0bd"}
+{"instance_id": "sphinx-doc__sphinx-7748", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "dbbdaf00ef5e419b30786a7a6e69b0bd"}
+{"instance_id": "sympy__sympy-13429", "sub": "sub_15", "mode": "all", "steps": ["companions 2"], "patch_md5": "eb4e880ff35a65be8b30deb6abee3af1"}
+{"instance_id": "django__django-11216", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "982c62ae05a4cc26f32e2e028f1df91d"}
+{"instance_id": "django__django-10531", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "a358f6811f7ceee92913cf3cacd74669"}
+{"instance_id": "django__django-11270", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "8f078e765e548564c9d4025d4fa7d51c"}
+{"instance_id": "django__django-10531", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "a358f6811f7ceee92913cf3cacd74669"}
+{"instance_id": "django__django-11270", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "8f078e765e548564c9d4025d4fa7d51c"}
+{"instance_id": "django__django-13085", "sub": "sub_1", "mode": "all", "steps": ["companions 2"], "patch_md5": "6e9cdc0fbd023fd294a219894a2bc34d"}
+{"instance_id": "django__django-13085", "sub": "sub_3", "mode": "all", "steps": ["companions 2"], "patch_md5": "6e9cdc0fbd023fd294a219894a2bc34d"}
+{"instance_id": "django__django-13085", "sub": "sub_4", "mode": "all", "steps": ["companions 2"], "patch_md5": "6e9cdc0fbd023fd294a219894a2bc34d"}
+{"instance_id": "django__django-15103", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "aacbace2b3729cf914bc090f8814cdc0"}
+{"instance_id": "django__django-15969", "sub": "sub_0", "mode": "all", "steps": ["companions 2"], "patch_md5": "e5d78c21858575d52cedd24a8c5a2682"}
+{"instance_id": "django__django-15969", "sub": "sub_3", "mode": "all", "steps": ["rename field_mappings->field_updates", "companions 1"], "patch_md5": "a49a3c125802cee1814cd99d38b15ffc"}
+{"instance_id": "django__django-15969", "sub": "sub_4", "mode": "all", "steps": ["companions 1"], "patch_md5": "09d214488b28f131e44286fe170ddb48"}
+{"instance_id": "django__django-16920", "sub": "sub_0", "mode": "all", "steps": ["companions 2"], "patch_md5": "44808ead96477cf52307dc21b7c40521"}
+{"instance_id": "django__django-15969", "sub": "sub_5", "mode": "all", "steps": ["companions 1"], "patch_md5": "09d214488b28f131e44286fe170ddb48"}
+{"instance_id": "pydata__xarray-4687", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "35b56dd7ddff07c1223354b7d996e416"}
+{"instance_id": "scikit-learn__scikit-learn-14890", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "526f1ac3a5a96dfe2991e7e528af5286"}
+{"instance_id": "sympy__sympy-12144", "sub": "sub_6", "mode": "all", "steps": ["companions 2"], "patch_md5": "b77f0ee0ba7a5412f34494a0c6c43026"}
+{"instance_id": "sympy__sympy-18698", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "022711c6f92de0f8018946c00dd998ef"}
+{"instance_id": "sympy__sympy-13236", "sub": "sub_2", "mode": "all", "steps": ["companions 2"], "patch_md5": "6037c78c48c17c4e0563cd30f377ed3e"}
+{"instance_id": "sympy__sympy-13236", "sub": "sub_4", "mode": "all", "steps": ["companions 2"], "patch_md5": "6037c78c48c17c4e0563cd30f377ed3e"}
+{"instance_id": "sympy__sympy-13236", "sub": "sub_5", "mode": "all", "steps": ["companions 6"], "patch_md5": "ec6f08a21ef95d4a76da477766db3253"}
+{"instance_id": "sympy__sympy-13236", "sub": "sub_6", "mode": "all", "steps": ["companions 6"], "patch_md5": "ec6f08a21ef95d4a76da477766db3253"}
+{"instance_id": "sympy__sympy-13236", "sub": "sub_9", "mode": "all", "steps": ["companions 6"], "patch_md5": "ec6f08a21ef95d4a76da477766db3253"}
+{"instance_id": "django__django-11669", "sub": "sub_1", "mode": "all", "steps": ["import SimpleLazyObject"], "patch_md5": "beb7fa74797b333cb454ffeacdf4392a"}
+{"instance_id": "django__django-12630", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "7d53aba3abd92ef116ce73dd99e599fd"}
+{"instance_id": "django__django-12630", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "4ca00f1cf9e71bba0f395be08317e00b"}
+{"instance_id": "django__django-12630", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "7d53aba3abd92ef116ce73dd99e599fd"}
+{"instance_id": "django__django-12630", "sub": "sub_3", "mode": "all", "steps": ["companions 1"], "patch_md5": "4ca00f1cf9e71bba0f395be08317e00b"}
+{"instance_id": "django__django-15630", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "1b0f45e00b8b2591423b76daea950625"}
+{"instance_id": "django__django-15630", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "1b0f45e00b8b2591423b76daea950625"}
+{"instance_id": "django__django-16366", "sub": "sub_1", "mode": "all", "steps": ["companions 2"], "patch_md5": "75d01e6a66083eacd0c24b5afb6bcc97"}
+{"instance_id": "django__django-11883", "sub": "sub_1", "mode": "all", "steps": ["companions 5"], "patch_md5": "163cb979c04cd218abf9f4a24b297331"}
+{"instance_id": "pylint-dev__pylint-5613", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "ed216c59ea9200787520e067f7c7001e"}
+{"instance_id": "pylint-dev__pylint-5613", "sub": "sub_1", "mode": "all", "steps": ["rename args->arguments", "companions 1"], "patch_md5": "43115136e29af4258e7fcfb0cf2c3c2d"}
+{"instance_id": "pytest-dev__pytest-8428", "sub": "sub_0", "mode": "all", "steps": ["companions 2", "import MARKED_FIXTURE"], "patch_md5": "6d9b6b1e19076742a51043c8cfd7c08d"}
+{"instance_id": "pytest-dev__pytest-8428", "sub": "sub_1", "mode": "all", "steps": ["companions 1", "import MARKED_FIXTURE", "import MARKED_FIXTURE"], "patch_md5": "0ee1c1cee3d5d7d697a9ceed74ec4228"}
+{"instance_id": "pytest-dev__pytest-8428", "sub": "sub_2", "mode": "all", "steps": ["companions 1", "import MARKED_FIXTURE", "import MARKED_FIXTURE"], "patch_md5": "0ee1c1cee3d5d7d697a9ceed74ec4228"}
+{"instance_id": "pytest-dev__pytest-8428", "sub": "sub_3", "mode": "all", "steps": ["companions 2", "import MARKED_FIXTURE"], "patch_md5": "6d9b6b1e19076742a51043c8cfd7c08d"}
+{"instance_id": "pytest-dev__pytest-8428", "sub": "sub_4", "mode": "all", "steps": ["companions 2", "import MARKED_FIXTURE"], "patch_md5": "6d9b6b1e19076742a51043c8cfd7c08d"}
+{"instance_id": "scikit-learn__scikit-learn-12758", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "27d11fdb3d9b4a7e8adb2e0c25cf978e"}
+{"instance_id": "scikit-learn__scikit-learn-13618", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "3fecd84ca9f794701187af5df1e05b1d"}
+{"instance_id": "scikit-learn__scikit-learn-13618", "sub": "sub_3", "mode": "all", "steps": ["companions 3"], "patch_md5": "db7c8969d65b93584775015fb1fac209"}
+{"instance_id": "scikit-learn__scikit-learn-13618", "sub": "sub_4", "mode": "all", "steps": ["companions 3"], "patch_md5": "db7c8969d65b93584775015fb1fac209"}
+{"instance_id": "scikit-learn__scikit-learn-15028", "sub": "sub_2", "mode": "all", "steps": ["companions 2"], "patch_md5": "321b0af2cd531a0c05833adcec5a8db0"}
+{"instance_id": "scikit-learn__scikit-learn-15028", "sub": "sub_4", "mode": "all", "steps": ["companions 2"], "patch_md5": "321b0af2cd531a0c05833adcec5a8db0"}
+{"instance_id": "scikit-learn__scikit-learn-15028", "sub": "sub_6", "mode": "all", "steps": ["companions 1"], "patch_md5": "4868219e9cd5a002a7c0fc623cd4d72f"}
+{"instance_id": "sympy__sympy-12798", "sub": "sub_0", "mode": "all", "steps": ["companions 4", "import Polynomial"], "patch_md5": "d4014361e8a675aa9f5bc732f9bcb418"}
+{"instance_id": "sympy__sympy-18922", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "630559463672e0f6e7cdeb2f9149c353"}
+{"instance_id": "scikit-learn__scikit-learn-9775", "sub": "sub_0", "mode": "all", "steps": ["import warnings"], "patch_md5": "f1e7456df1b640b18449b76754a8ed8c"}
+{"instance_id": "sympy__sympy-18922", "sub": "sub_3", "mode": "all", "steps": ["companions 1"], "patch_md5": "630559463672e0f6e7cdeb2f9149c353"}
+{"instance_id": "scikit-learn__scikit-learn-9775", "sub": "sub_1", "mode": "all", "steps": ["companions 1", "import precomputed"], "patch_md5": "f6b4f4b5aaefa2bd25daa04e7339986d"}
+{"instance_id": "scikit-learn__scikit-learn-9775", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "643b1abe17fa7595d428da36f384820f"}
+{"instance_id": "astropy__astropy-13417", "sub": "sub_5", "mode": "all", "steps": ["companions 2"], "patch_md5": "e5fb584bded617c4d56d7622af2377ec"}
+{"instance_id": "astropy__astropy-13417", "sub": "sub_6", "mode": "all", "steps": ["companions 2"], "patch_md5": "e5fb584bded617c4d56d7622af2377ec"}
+{"instance_id": "astropy__astropy-13417", "sub": "sub_9", "mode": "all", "steps": ["companions 5"], "patch_md5": "0a91dc1ec145ccabe3ba457cf9b16318"}
+{"instance_id": "django__django-12669", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "d263c20251363bb0cbf78cbc8bdc6e27"}
+{"instance_id": "django__django-12669", "sub": "sub_3", "mode": "all", "steps": ["companions 1"], "patch_md5": "d263c20251363bb0cbf78cbc8bdc6e27"}
+{"instance_id": "django__django-11630", "sub": "sub_0", "mode": "all", "steps": ["import settings"], "patch_md5": "885ed9f1536fe024bf4f904dec1f3355"}
+{"instance_id": "django__django-11630", "sub": "sub_1", "mode": "all", "steps": ["import settings"], "patch_md5": "60dbbd0ab43a6f722aeaf3b24f8e0854"}
+{"instance_id": "django__django-13952", "sub": "sub_1", "mode": "all", "steps": ["companions 2"], "patch_md5": "28ac65abcae393f0fc794e324437b9d6"}
+{"instance_id": "django__django-13952", "sub": "sub_2", "mode": "all", "steps": ["companions 2"], "patch_md5": "28ac65abcae393f0fc794e324437b9d6"}
+{"instance_id": "django__django-13952", "sub": "sub_3", "mode": "all", "steps": ["companions 2"], "patch_md5": "a5c7944a54e93360aba4066e93a8f633"}
+{"instance_id": "django__django-13952", "sub": "sub_4", "mode": "all", "steps": ["companions 2"], "patch_md5": "a5c7944a54e93360aba4066e93a8f633"}
+{"instance_id": "astropy__astropy-13398", "sub": "sub_4", "mode": "all", "steps": ["companions 2", "import AltAz", "import AltAz"], "patch_md5": "ac6306808e2dea9a669859a65257363d"}
+{"instance_id": "django__django-15682", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "1d7a4ac6a5664acabe1aea6f63f683e5"}
+{"instance_id": "astropy__astropy-13398", "sub": "sub_5", "mode": "all", "steps": ["companions 3"], "patch_md5": "d956f559769ac7e3cb2e331dfd347e0d"}
+{"instance_id": "django__django-16208", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "cd95ebe54e6731cd35abe8481c03699d"}
+{"instance_id": "astropy__astropy-13398", "sub": "sub_6", "mode": "all", "steps": ["companions 1"], "patch_md5": "b6587126476bbade2200f5f2c5fb27b1"}
+{"instance_id": "pydata__xarray-6804", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "af088c86e5f1e2d47defe890773b3b94"}
+{"instance_id": "pydata__xarray-6804", "sub": "sub_1", "mode": "all", "steps": ["companions 3"], "patch_md5": "20912a29cf2e53ce453af5438000064f"}
+{"instance_id": "pydata__xarray-6804", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "b5941b8892d5f5468bda1d45ae60a66e"}
+{"instance_id": "pydata__xarray-6804", "sub": "sub_3", "mode": "all", "steps": ["companions 1"], "patch_md5": "af088c86e5f1e2d47defe890773b3b94"}
+{"instance_id": "pydata__xarray-6804", "sub": "sub_4", "mode": "all", "steps": ["companions 3"], "patch_md5": "20912a29cf2e53ce453af5438000064f"}
+{"instance_id": "pydata__xarray-6804", "sub": "sub_5", "mode": "all", "steps": ["companions 3"], "patch_md5": "20912a29cf2e53ce453af5438000064f"}
+{"instance_id": "pylint-dev__pylint-4703", "sub": "sub_1", "mode": "all", "steps": ["companions 1"], "patch_md5": "c3335f4667bcc617727e4c34a919476a"}
+{"instance_id": "scikit-learn__scikit-learn-9274", "sub": "sub_0", "mode": "all", "steps": ["companions 2"], "patch_md5": "2f5685c8f3241403d4b68fce834eba08"}
+{"instance_id": "scikit-learn__scikit-learn-9274", "sub": "sub_1", "mode": "all", "steps": ["companions 5"], "patch_md5": "a7b0023fca2ff32c2ce94fc9b2d718b0"}
+{"instance_id": "scikit-learn__scikit-learn-9274", "sub": "sub_4", "mode": "all", "steps": ["companions 1"], "patch_md5": "1abc50b26f27d945081125871962205f"}
+{"instance_id": "scikit-learn__scikit-learn-9274", "sub": "sub_7", "mode": "all", "steps": ["companions 5"], "patch_md5": "a7b0023fca2ff32c2ce94fc9b2d718b0"}
+{"instance_id": "scikit-learn__scikit-learn-9274", "sub": "sub_10", "mode": "all", "steps": ["companions 2"], "patch_md5": "2f5685c8f3241403d4b68fce834eba08"}
+{"instance_id": "sympy__sympy-13852", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "2e68b5af923172afdab3e223813ee286"}
+{"instance_id": "sympy__sympy-19040", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "d79523720a57f7ed8f080f65803f5f23"}
+{"instance_id": "django__django-14282", "sub": "sub_0", "mode": "all", "steps": ["companions 1"], "patch_md5": "f76ceae4d8c816780bdd4b1462024285"}
+{"instance_id": "django__django-16072", "sub": "sub_2", "mode": "all", "steps": ["companions 1", "import Field", "import Field"], "patch_md5": "ddcf5b5c4d6b9f5c49be59700f9e7d86"}
+{"instance_id": "django__django-16072", "sub": "sub_4", "mode": "all", "steps": ["companions 1"], "patch_md5": "001faf180c4a3ea35c29ced2986f66c8"}
+{"instance_id": "matplotlib__matplotlib-19743", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "36c6464671454eff6584390a0496b241"}
+{"instance_id": "matplotlib__matplotlib-26341", "sub": "sub_3", "mode": "all", "steps": ["companions 2"], "patch_md5": "4608394e249bad1c86257e46fc26d1d0"}
+{"instance_id": "matplotlib__matplotlib-19743", "sub": "sub_4", "mode": "all", "steps": ["companions 2"], "patch_md5": "8e82f4bab51c8c272f27225a1c4c3c3a"}
+{"instance_id": "pydata__xarray-3338", "sub": "sub_2", "mode": "all", "steps": ["companions 5"], "patch_md5": "1f172f37899bb1095eb6355e1efbb217"}
+{"instance_id": "matplotlib__matplotlib-19743", "sub": "sub_5", "mode": "all", "steps": ["companions 2"], "patch_md5": "8e82f4bab51c8c272f27225a1c4c3c3a"}
+{"instance_id": "pydata__xarray-3338", "sub": "sub_3", "mode": "all", "steps": ["companions 5"], "patch_md5": "1f172f37899bb1095eb6355e1efbb217"}
+{"instance_id": "pydata__xarray-3338", "sub": "sub_5", "mode": "all", "steps": ["companions 5"], "patch_md5": "1f172f37899bb1095eb6355e1efbb217"}
+{"instance_id": "matplotlib__matplotlib-19743", "sub": "sub_6", "mode": "all", "steps": ["companions 1"], "patch_md5": "36c6464671454eff6584390a0496b241"}
+{"instance_id": "pydata__xarray-3338", "sub": "sub_8", "mode": "all", "steps": ["companions 5"], "patch_md5": "1f172f37899bb1095eb6355e1efbb217"}
+{"instance_id": "pylint-dev__pylint-4398", "sub": "sub_2", "mode": "all", "steps": ["rename fail_on_vals_val->enable_fail_on_messages", "companions 1"], "patch_md5": "aa9f24c50ea9ba7343b58aaf01db6761"}
+{"instance_id": "pylint-dev__pylint-4398", "sub": "sub_3", "mode": "all", "steps": ["companions 1"], "patch_md5": "7cc03abff3eeac3a72e2b5229f49ec3a"}
+{"instance_id": "pylint-dev__pylint-4398", "sub": "sub_4", "mode": "all", "steps": ["companions 2"], "patch_md5": "f72ba407e79a883f5baf7ae8fc775bc8"}
+{"instance_id": "sympy__sympy-13043", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "2db5beb7a7c41598a53abf4ab1e3b0f4"}
+{"instance_id": "sympy__sympy-15222", "sub": "sub_0", "mode": "all", "steps": ["companions 3"], "patch_md5": "a3f4725fc659193c2bb45d29b93359de"}
+{"instance_id": "sympy__sympy-20134", "sub": "sub_0", "mode": "all", "steps": ["companions 2"], "patch_md5": "d28e2c8376be3fc8dde95d545ac94409"}
+{"instance_id": "sympy__sympy-20134", "sub": "sub_1", "mode": "all", "steps": ["companions 2"], "patch_md5": "d28e2c8376be3fc8dde95d545ac94409"}
+{"instance_id": "sympy__sympy-20134", "sub": "sub_2", "mode": "all", "steps": ["companions 2"], "patch_md5": "d28e2c8376be3fc8dde95d545ac94409"}
+{"instance_id": "sympy__sympy-21370", "sub": "sub_2", "mode": "all", "steps": ["companions 1"], "patch_md5": "49b4963732a60164dfc8435d3f73bee1"}
+{"instance_id": "sympy__sympy-21370", "sub": "sub_3", "mode": "all", "steps": ["companions 1"], "patch_md5": "bdc24537610a9f31b61ec1ef645c1d7c"}
+{"instance_id": "sympy__sympy-15222", "sub": "sub_6", "mode": "all", "steps": ["companions 3"], "patch_md5": "a3f4725fc659193c2bb45d29b93359de"}
+{"instance_id": "sympy__sympy-15222", "sub": "sub_7", "mode": "all", "steps": ["companions 1"], "patch_md5": "e800ff7733fb007166a36112607cdb4c"}

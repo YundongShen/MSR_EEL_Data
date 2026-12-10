@@ -1,0 +1,30 @@
+seeds [1, 2, 3, 4, 42] | common issues 82
+  ndcg_k     s1 0.8016  s2 0.8254  s3 0.7977  s4 0.8225  s42 0.8066  | mean 0.8108 sd 0.0125
+  t1_recall  s1 0.8069  s2 0.7721  s3 0.7818  s4 0.8007  s42 0.7622  | mean 0.7847 sd 0.0189
+  t2_recall  s1 0.7742  s2 0.8643  s3 0.7875  s4 0.8038  s42 0.7962  | mean 0.8052 sd 0.0348
+  psr        s1 0.9146  s2 0.9268  s3 0.8659  s4 0.8902  s42 0.8780  | mean 0.8951 sd 0.0253
+== seed-averaged EEL (5 seeds) vs ce_full
+  ndcg_k     n=82 diff -0.0086 CI [-0.0685, +0.0511]  better 20/worse 25 sign p=0.551  seeds above baseline 2/5
+  t1_recall  n=43 diff +0.0294 CI [-0.0637, +0.1243]  better 12/worse 12 sign p=1.000  seeds above baseline 5/5
+  t2_recall  n=47 diff +0.0017 CI [-0.0905, +0.0938]  better 10/worse 15 sign p=0.424  seeds above baseline 2/5
+  psr        n=82 diff +0.1268 CI [+0.0585, +0.2049]  better 14/worse 4 sign p=0.031  seeds above baseline 5/5
+== seed-averaged EEL (5 seeds) vs coderanker
+  ndcg_k     n=82 diff +0.2004 CI [+0.1199, +0.2851]  better 47/worse 13 sign p=0.000  seeds above baseline 5/5
+  t1_recall  n=43 diff +0.2534 CI [+0.1437, +0.3683]  better 25/worse 4 sign p=0.000  seeds above baseline 5/5
+  t2_recall  n=47 diff +0.1664 CI [+0.0649, +0.2714]  better 24/worse 10 sign p=0.024  seeds above baseline 5/5
+  psr        n=82 diff +0.0049 CI [-0.0488, +0.0610]  better 5/worse 7 sign p=0.774  seeds above baseline 2/5
+== seed-averaged EEL (5 seeds) vs cross_encoder
+  ndcg_k     n=82 diff +0.1044 CI [+0.0272, +0.1831]  better 33/worse 22 sign p=0.177  seeds above baseline 5/5
+  t1_recall  n=43 diff +0.0945 CI [+0.0071, +0.1900]  better 14/worse 11 sign p=0.690  seeds above baseline 5/5
+  t2_recall  n=47 diff +0.1072 CI [-0.0069, +0.2208]  better 19/worse 15 sign p=0.608  seeds above baseline 5/5
+  psr        n=82 diff +0.0780 CI [+0.0146, +0.1439]  better 11/worse 3 sign p=0.057  seeds above baseline 5/5
+== seed-averaged EEL (5 seeds) vs sc_full
+  ndcg_k     n=82 diff +0.3824 CI [+0.2890, +0.4737]  better 62/worse 9 sign p=0.000  seeds above baseline 5/5
+  t1_recall  n=43 diff +0.4608 CI [+0.3496, +0.5749]  better 35/worse 0 sign p=0.000  seeds above baseline 5/5
+  t2_recall  n=47 diff +0.2930 CI [+0.1653, +0.4235]  better 28/worse 9 sign p=0.003  seeds above baseline 5/5
+  psr        n=82 diff +0.6390 CI [+0.5366, +0.7390]  better 56/worse 1 sign p=0.000  seeds above baseline 5/5
+== seed-averaged EEL (5 seeds) vs judge_full
+  ndcg_k     n=82 diff +0.3823 CI [+0.2960, +0.4682]  better 67/worse 5 sign p=0.000  seeds above baseline 5/5
+  t1_recall  n=43 diff +0.3503 CI [+0.2405, +0.4658]  better 30/worse 2 sign p=0.000  seeds above baseline 5/5
+  t2_recall  n=47 diff +0.3550 CI [+0.2387, +0.4706]  better 37/worse 4 sign p=0.000  seeds above baseline 5/5
+  psr        n=82 diff +0.7732 CI [+0.6805, +0.8561]  better 67/worse 1 sign p=0.000  seeds above baseline 5/5

@@ -1,0 +1,18 @@
+===== pilot   job 18660657   node node051   Wed Dec  9 20:51:54 CET 2026
+scratch /scratch/local/execval_18660657
+/dev/mapper/vg_scratch-lv_scratch   14T   99G   14T   1% /scratch/local
+16
+              total        used        free      shared  buff/cache   available
+Mem:           1007          67         756           0         183         934
+--- network from compute node
+200  https://pypi.org/simple/swebench/
+200  https://huggingface.co/api/datasets/princeton-nlp/SWE-bench
+200  https://auth.docker.io/token
+docker-ratelimit-source: 130.236.103.149
+ratelimit-limit: 100;w=3600
+ratelimit-remaining: 100;w=3600
+--- venv + swebench
+Name: swebench
+Version: 5.0.2
+ERROR: Pipe to stdout was broken
+SWEBENCH INSTALL FAILED

@@ -1,0 +1,8 @@
+group            issues no patch run err env bad valid         applied    F2P all pass        resolved
+all                 229       32       0      24   173 164/173 (94.8%)  49/173 (28.3%)  42/173 (24.3%)
+same_as_genuine     178        0       0      22   156 148/156 (94.9%)  48/156 (30.8%)  42/156 (26.9%)
+differs              22        3       0       2    17   16/17 (94.1%)     1/17 (5.9%)     0/17 (0.0%)
+no_genuine           29       29       0       0     0               -               -               -
+F2P partly passing (some but not all F2P tests): 11
+gold runs: 155, gold resolved: 131
+merged from test_shard0-3.jsonl (jobs 18661843-46), Thu Dec 10 00:29:11 CET 2026

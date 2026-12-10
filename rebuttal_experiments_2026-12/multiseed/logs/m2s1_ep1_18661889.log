@@ -1,0 +1,12 @@
+===== M2 seed 1 EPOCH 1 on 1cdf6f2   job 18661889   node node067   Wed Dec  9 23:56:01 CET 2026 =====
+--- inputs (sha256)
+6e489d929a3244d76f7dc134df2dc83b12ee88b000e1129569af212a2fe283e2  /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/ft_noformat/instances_all_1cdf6f2_oldschema.jsonl
+e558a886a535dfaa8418cd0469607caf9bbd58768933959e12149fbcfd403ea1  /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/submit_1cdf6f2/tier3_hunks.jsonl
+4ac1856d193056b522719ff4b12a04f17e1f56accb5f12f77c93a7de141bf5ab  /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/submit_1cdf6f2/instances_test_oldschema.jsonl
+eb75c2c8c2bd22f878536aa96be9a87c17a351fe538f7645e71f5cb254d643db  data/processed/splits.json
+012c9e95413df1fc20ecfd78da929244e6ff0db4760f8930eadbadac0f598f64  train_old.py
+cadba4e98dfd5a09bbbb5ad6fbb107314754d3b9ffab234028edafe4c159109b  /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/multiseed/train_old_seed.py
+2b380aafd76a485b2cc6ce272a2291d5e9fee45e3b006b2bd03c1c5f5987f2c8  evaluate.py
+5f85bf6bd91f4403eb481c3bb149ccce242dace08f45530b6913707ed3d99419  config.py
+--- training log: /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/multiseed/logs/train_m2_seed1_ep1_18661889.log
+[2026-12-10T01:19:32.861] error: *** JOB 18661889 ON node067 CANCELLED AT 2026-12-10T01:19:32 DUE to SIGNAL Terminated ***

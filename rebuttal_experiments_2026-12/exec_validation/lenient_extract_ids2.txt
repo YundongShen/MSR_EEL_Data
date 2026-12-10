@@ -1,0 +1,1 @@
+django__django-10997,django__django-14805,django__django-15969,matplotlib__matplotlib-24970,pylint-dev__pylint-4492,scikit-learn__scikit-learn-13536,scikit-learn__scikit-learn-25747,sphinx-doc__sphinx-9828,sympy__sympy-13043,sympy__sympy-15678,sympy__sympy-18621,sympy__sympy-23141

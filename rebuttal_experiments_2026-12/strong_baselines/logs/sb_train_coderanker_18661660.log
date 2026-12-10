@@ -1,0 +1,18 @@
+===== job 18661660 node node094 modes coderanker pilot 0 Wed Dec  9 23:08:53 CET 2026
+===== coderanker Wed Dec  9 23:08:53 CET 2026
+23:08:57 train: 1833 issues, retained 7573, Tier-3 986, issues with Tier-3 581
+23:08:59 val: 229 issues, retained 788, Tier-3 128, issues with Tier-3 80
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at microsoft/codebert-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+23:09:05 coderanker: train examples 31278 per class [7573, 986, 22719], class weights [1.377, 10.574, 0.459]
+23:21:47 coderanker epoch 1 train_loss 1.0651 val_loss 1.0098
+23:34:29 coderanker epoch 2 train_loss 0.7772 val_loss 0.7533
+23:47:15 coderanker epoch 3 train_loss 0.7414 val_loss 0.7492
+00:00:00 coderanker epoch 4 train_loss 0.5180 val_loss 0.8218
+00:12:46 coderanker epoch 5 train_loss 0.4130 val_loss 0.5381
+00:25:29 coderanker epoch 6 train_loss 0.2869 val_loss 0.7291
+00:38:12 coderanker epoch 7 train_loss 0.2052 val_loss 0.7216
+00:50:55 coderanker epoch 8 train_loss 0.1543 val_loss 0.9379
+00:51:25 [coderanker] TEST n=82 nDCG@k=0.6104 T1-Recall=0.5313 T2-Recall=0.6387 PSR=0.8902
+00:51:25 meta {"best_epoch": 5, "best_val_loss": 0.538072455344436, "class_counts": [7573, 986, 22719], "seconds": 6146}
+Done Thu Dec 10 00:51:26 CET 2026

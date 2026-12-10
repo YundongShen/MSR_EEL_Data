@@ -1,0 +1,25 @@
+F2P, informative locations (n=442):
+  strict (target tests all pass)                                   154/442 = 34.8%
+  >=1 target test passes                                           167/442 = 37.8%
+  lenient (pass, or format/naming failure AND judged A/B)          304/442 = 68.8%
+  judged (pass, or judged A/B)                                     388/442 = 87.8%
+  lenient+ (>=1 flip, or judged A/B, or format/naming failure)     429/442 = 97.1%
+  by issue (200), >=1 hunk OK: strict 51.0% | judged 96.5% | lenient+ 99.0%
+F2P, locations the tests do not need (n=296): F2P still all pass as written 271/296 = 91.6% | judged A/B 224/296
+P2P, all substituted hunks: run 733/738 | no new P2P failure vs reference patch 498/733 = 67.9% | P2P tests passing 121078/140669 = 86.1% (reference patch on the same runs 100.0%)
+P2P, informative: run 437/442 | no new P2P failure vs reference patch 252/437 = 57.7% | P2P tests passing 51157/62913 = 81.3% (reference patch on the same runs 100.0%)
+P2P, not needed by tests: run 296/296 | no new P2P failure vs reference patch 246/296 = 83.1% | P2P tests passing 69921/77756 = 89.9% (reference patch on the same runs 100.0%)
+F2P strict AND no new P2P failure (informative, run): 134/437 = 30.7%
+F2P judged AND no new P2P failure (informative, run): 227/437 = 51.9%
+F2P lenient+ AND no new P2P failure (informative, run): 240/437 = 54.9%
+===== P2P fair = no more P2P failures than the reference patch OR its ablation (a break that removing the maintainer hunk already causes is not the hunk's); lenient = fair, or the failure is format/naming/interface
+F2P informative: >=1 flip or judged A/B 390/442 = 88.2%
+P2P all: strict(vs reference) 498/733 = 67.9% | fair(vs reference or ablation) 582/733 = 79.4% | lenient(fair or format/naming failure) 692/733 = 94.4%
+P2P informative: strict(vs reference) 252/437 = 57.7% | fair(vs reference or ablation) 325/437 = 74.4% | lenient(fair or format/naming failure) 405/437 = 92.7%
+P2P not needed: strict(vs reference) 246/296 = 83.1% | fair(vs reference or ablation) 257/296 = 86.8% | lenient(fair or format/naming failure) 287/296 = 97.0%
+F2P strict AND p2p fair: 143/437 = 32.7%
+F2P strict AND p2p lenient: 146/437 = 33.4%
+F2P lenient AND p2p fair: 227/437 = 51.9%
+F2P lenient AND p2p lenient: 293/437 = 67.0%
+F2P judged AND p2p fair: 288/437 = 65.9%
+F2P judged AND p2p lenient: 354/437 = 81.0%

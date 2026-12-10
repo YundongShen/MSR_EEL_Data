@@ -1,0 +1,125 @@
+===== M2 seed 1 on 1cdf6f2   job 18660633   node node079   Thu Dec 10 01:17:52 CET 2026 =====
+--- inputs (sha256)
+6e489d929a3244d76f7dc134df2dc83b12ee88b000e1129569af212a2fe283e2  /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/ft_noformat/instances_all_1cdf6f2_oldschema.jsonl
+e558a886a535dfaa8418cd0469607caf9bbd58768933959e12149fbcfd403ea1  /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/submit_1cdf6f2/tier3_hunks.jsonl
+4ac1856d193056b522719ff4b12a04f17e1f56accb5f12f77c93a7de141bf5ab  /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/submit_1cdf6f2/instances_test_oldschema.jsonl
+eb75c2c8c2bd22f878536aa96be9a87c17a351fe538f7645e71f5cb254d643db  data/processed/splits.json
+012c9e95413df1fc20ecfd78da929244e6ff0db4760f8930eadbadac0f598f64  train_old.py
+cadba4e98dfd5a09bbbb5ad6fbb107314754d3b9ffab234028edafe4c159109b  /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/multiseed/train_old_seed.py
+2b380aafd76a485b2cc6ce272a2291d5e9fee45e3b006b2bd03c1c5f5987f2c8  evaluate.py
+5f85bf6bd91f4403eb481c3bb149ccce242dace08f45530b6913707ed3d99419  config.py
+--- diff train_old.py train_old_seed.py
+2a3,14
+> MULTISEED COPY (2026-12-09): byte-identical to ~/eel_rerun/train_old.py (the code of the EEL/M2 run, Slurm job
+> 17788615) except for one added CLI option, --seed, which overrides cfg.train.seed (default 42 from config.py).
+> Run it with PYTHONPATH=/home/x_yushe/eel_rerun and cwd ~/eel_rerun, like the original.
+> Added later the same day (split a seed run into "epoch 1 now" + "continue later", see train_m2_seed_ep1.slurm):
+>   * epoch_NNN.pt also stores the LR-scheduler state and the python/numpy/torch/CUDA RNG states (best.pt is unchanged),
+>     and a resume restores them, so a resumed run continues the same LR schedule and random stream.
+>   * stopping inside the trainer: env/file STOP_AFTER_EPOCH caps the epochs; otherwise stop once val_loss has not
+>     improved for 2 epochs (the rule train_m2_seed.slurm already applies).  On a stop the last epoch_NNN.pt is copied to
+>     checkpoints_submit/m2_new_1cdf6f2_seed<N>/.
+>   * auto-resume: if multiseed/AUTO_RESUME exists (and NO_AUTO_RESUME is unset), resume from the newest
+>     checkpoints_submit/m2_new_1cdf6f2_seed<N>/epoch_NNN.pt and seed the run's best.pt with the saved best.pt.
+> 
+25a38
+> import shutil
+285a299
+>     scheduler: LambdaLR | None = None,
+286a301,307
+>     extra = {}
+>     if scheduler is not None:   # epoch_NNN.pt only: what a resume needs to continue the same run
+>         extra["scheduler_state"] = scheduler.state_dict()
+>         extra["rng_state"] = {
+>             "python": random.getstate(), "numpy": np.random.get_state(), "torch": torch.get_rng_state(),
+>             "cuda": torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None,
+>         }
+292a314
+>         **extra,
+405a428,437
+>     seed_dest = Path("/proj/test_extender/ICLR/EditBoundaryDetection/checkpoints_submit") / f"m2_new_1cdf6f2_seed{cfg.train.seed}"
+>     if (not cfg.train.resume_from and not os.environ.get("NO_AUTO_RESUME")
+>             and Path(__file__).resolve().with_name("AUTO_RESUME").exists()):
+>         saved = sorted(seed_dest.glob("epoch_[0-9][0-9][0-9].pt"))
+>         if saved and (seed_dest / "best.pt").exists():
+>             cfg.train.resume_from = str(saved[-1])
+>             shutil.copy2(seed_dest / "best.pt", ckpt_dir / "best.pt")   # copy2 keeps mtime: the slurm watcher does not copy it back
+>             log.info("AUTO_RESUME: %s (best.pt copied from %s)", saved[-1], seed_dest)
+>     resume_ckpt = None
+>     best_epoch = 0
+409a442,452
+>         resume_ckpt = torch.load(cfg.train.resume_from, map_location="cpu", weights_only=False)
+>         best_epoch = start_epoch
+>         if (ckpt_dir / "best.pt").exists():
+>             b = torch.load(ckpt_dir / "best.pt", map_location="cpu", weights_only=False, mmap=True)
+>             best_epoch, best_val_loss = b["epoch"], b["val_loss"]
+>         if "scheduler_state" in resume_ckpt:
+>             scheduler.load_state_dict(resume_ckpt["scheduler_state"])
+>         else:
+>             log.warning("Resume checkpoint has no scheduler state: LR schedule restarts")
+>         log.info("Resume: start_epoch=%d best_epoch=%d best_val_loss=%.4f lr=%.3e",
+>                  start_epoch, best_epoch, best_val_loss, scheduler.get_last_lr()[0])
+432a476,485
+>     # RNG states last, right before the loop, so the resumed run draws the same stream as an uninterrupted one
+>     if resume_ckpt is not None and "rng_state" in resume_ckpt:
+>         r = resume_ckpt["rng_state"]
+>         random.setstate(r["python"]); np.random.set_state(r["numpy"]); torch.set_rng_state(r["torch"])
+>         if r["cuda"] is not None and torch.cuda.is_available():
+>             torch.cuda.set_rng_state_all(r["cuda"])
+>         log.info("Resume: RNG states restored")
+>     resume_ckpt = None
+> 
+>     _stop_file = Path(__file__).resolve().with_name("STOP_AFTER_EPOCH")
+450a504
+>         epoch_path = ckpt_dir / f"epoch_{epoch + 1:03d}.pt"
+453c507
+<             ckpt_dir / f"epoch_{epoch + 1:03d}.pt",
+---
+>             epoch_path, scheduler=scheduler,
+456a511
+>             best_epoch = epoch + 1
+460a516,532
+>         # Stopping (added 2026-12-09 while the seed jobs were queued).  The 10-epoch LR schedule is unchanged, so every
+>         # checkpoint up to the stop is identical to a full run; best.pt = lowest val_loss among the epochs trained.
+>         #   cap:      env STOP_AFTER_EPOCH, else file multiseed/STOP_AFTER_EPOCH
+>         #   patience: val_loss not improved for 2 epochs (same rule as the watcher in train_m2_seed.slurm, but it also
+>         #             holds after a resume, when the job's log does not contain the earlier epochs)
+>         cap = os.environ.get("STOP_AFTER_EPOCH") or (_stop_file.read_text().strip() if _stop_file.exists() else "")
+>         reason = None
+>         if cap and epoch + 1 >= int(cap):
+>             reason = f"cap STOP_AFTER_EPOCH={cap}"
+>         elif epoch + 1 - best_epoch >= 2:
+>             reason = f"val_loss not improved for 2 epochs (best epoch {best_epoch})"
+>         if reason:
+>             seed_dest.mkdir(parents=True, exist_ok=True)
+>             shutil.copy2(epoch_path, seed_dest / (epoch_path.name + ".tmp"))
+>             os.replace(seed_dest / (epoch_path.name + ".tmp"), seed_dest / epoch_path.name)
+>             log.info("Stopping after epoch %d: %s; %s copied to %s", epoch + 1, reason, epoch_path.name, seed_dest)
+>             break
+488a561
+>     parser.add_argument("--seed", type=int, default=None, help="Override cfg.train.seed (default 42)")
+491a565,566
+>     if args.seed is not None:
+>         cfg.train.seed = args.seed
+--- training log: /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/multiseed/logs/train_m2_seed1_18660633.log
+--- per-epoch losses
+04:24:50 [INFO] Epoch 1 — train_loss=0.9261  val_loss=4.6627
+07:31:01 [INFO] Epoch 2 — train_loss=0.5434  val_loss=4.6552
+best.pt: epoch 2 val_loss 4.6552
+===== EVAL best.pt (seed 1) on the 1cdf6f2 test set =====
+07:32:16 [INFO] Device: cuda
+07:32:16 [INFO] use_projection: True
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+/home/x_yushe/eel_rerun/evaluate.py:69: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(ckpt_path, map_location=device)
+07:32:19 [INFO] Loaded encoder from /tmp/m2seed1_18660633/ckpt/best.pt
+07:32:19 [INFO] === Experiment 2: Retrieval ===
+07:32:19 [INFO] Test instances: 229
+07:32:19 [INFO] Tier-3 lookup: 743 instances with scope-creep hunks
+07:32:19 [INFO] Building repo-level distractor pool (test split only) …
+07:32:19 [INFO] Repo pool: 11 repos, 862 total hunks
+07:35:42 [INFO] T1-Recall(K=gold)  mean=0.8069  std=0.2960  n=43  (top-K = |T1∪T2|)
+07:35:42 [INFO] nDCG@k_gold  mean=0.8016  std=0.3102  n=82  (k = |T1∪T2| per instance)
+07:35:42 [INFO] T2-Recall(K=gold)  mean=0.7742  std=0.3292  n=47  (top-K = |T1∪T2|)
+07:35:42 [INFO] Perfect-Sep  mean=0.9146  n=82  (all T3 ranked after all gold)
+Done Thu Dec 10 07:35:44 CET 2026

@@ -1,0 +1,7 @@
+all informative              n=442  H1 34.8% | H1 or (format/naming failure AND judged A/B) 68.8% | H1 or format/naming failure 77.6% | H1 or judged A 58.4% | H1 or judged A/B 87.8%
+  without verbatim copies    n=416  H1 30.8% | H1 or (format/naming failure AND judged A/B) 66.8% | H1 or format/naming failure 76.2% | H1 or judged A 55.8% | H1 or judged A/B 87.0%
+  sample 0                   n=135  H1 43.0% | H1 or (format/naming failure AND judged A/B) 68.9% | H1 or format/naming failure 70.4% | H1 or judged A 70.4% | H1 or judged A/B 96.3%
+  samples 1-5                n=307  H1 31.3% | H1 or (format/naming failure AND judged A/B) 68.7% | H1 or format/naming failure 80.8% | H1 or judged A 53.1% | H1 or judged A/B 84.0%
+[('pass', 154), ('naming: missing name', 95), ('logic: wrong value', 60), ('naming: attribute name', 44), ('format: syntax/indent', 22), ('logic: other TypeError', 19), ('interface: argument signature', 17), ('logic: other exception', 14), ('format: message wording', 6), ('format: patch did not apply', 5), ('logic: did not raise', 5), ('logic: no error found', 1)]
+format/naming failures by judge label: Counter({'B': 88, 'A': 62, 'C': 39})
+by issue (200): >=1 hunk OK under 'H1 or (format/naming AND judged A/B)': 79.5%

@@ -1,0 +1,17 @@
+{
+ "counts": {
+  "test|empty|False|True": 3,
+  "test|empty|None|True": 29,
+  "test|patch|False|True": 133,
+  "test|patch|True|True": 64,
+  "train|empty|False|True": 51,
+  "train|empty|None|True": 216,
+  "train|patch|False|True": 1401,
+  "train|patch|True|True": 165,
+  "val|empty|False|True": 12,
+  "val|empty|None|True": 30,
+  "val|patch|False|True": 171,
+  "val|patch|True|True": 16
+ },
+ "genuine_patch_key": "extracted_diff"
+}

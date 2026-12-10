@@ -1,0 +1,13 @@
+20:52:42 [INFO] Device: cuda
+20:52:42 [INFO] Loading dataset from /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/ft_noformat/instances_all_1cdf6f2_oldschema.jsonl
+20:52:45 [INFO] Dataset stats: {'total_pairs': 250734, 'by_pair_type': {'req_hunk': 9223, 'orig_hunk': 15815, 'req_orig': 218166, 'req_test': 7530}, 'by_tier': {1: 9257, 2: 15781}, 'unique_instances': 2291}
+20:52:45 [INFO] Splits — train: 207834  val: 20446
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+20:52:50 [INFO] Encoder parameters: 126,720,768
+20:52:50 [INFO] Loaded Tier-3 hard negatives: 743 instances (applied to req_hunk + orig_hunk)
+20:52:50 [INFO] === Epoch 1 / 10 ===
+20:54:01 [INFO] step=50  loss=3.3440  τ=0.070  lr=5.00e-06  [orig_hunk=0.347  req_hunk=0.970  req_orig=1.450  req_test=0.577]
+20:55:13 [INFO] step=100  loss=2.7889  τ=0.070  lr=1.00e-05  [req_orig=0.398  orig_hunk=0.294  req_hunk=0.888  req_test=1.210]
+20:56:22 [INFO] step=150  loss=2.5522  τ=0.070  lr=1.50e-05  [req_test=0.739  req_orig=1.037  orig_hunk=0.413  req_hunk=0.363]
+20:57:32 [INFO] step=200  loss=2.4177  τ=0.070  lr=2.00e-05  [req_test=0.681  req_orig=0.771  req_hunk=0.692  orig_hunk=0.273]
+20:58:42 [INFO] step=250  loss=2.4785  τ=0.070  lr=2.00e-05  [req_hunk=0.907  orig_hunk=0.736  req_orig=0.687  req_test=0.148]

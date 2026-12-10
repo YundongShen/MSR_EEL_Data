@@ -1,0 +1,9 @@
+===== lenient shard 1   job 18662016   node node094   Thu Dec 10 00:37:27 CET 2026
+6 tasks to run (0 already done), workers=2
+00:38:10 {"instance_id": "sympy__sympy-12108", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 2.2, "error": null}
+00:38:56 {"instance_id": "sympy__sympy-13043", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 3.3, "error": null}
+00:39:34 {"instance_id": "sympy__sympy-13877", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 2.5, "error": null}
+00:40:05 {"instance_id": "sympy__sympy-18621", "applied": false, "f2p_all_pass": null, "resolved": null, "test_s": null, "error": null}
+00:40:42 {"instance_id": "sympy__sympy-20442", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 5.0, "error": null}
+00:42:29 {"instance_id": "scikit-learn__scikit-learn-15094", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 248.0, "error": null}
+Done Thu Dec 10 00:42:30 CET 2026

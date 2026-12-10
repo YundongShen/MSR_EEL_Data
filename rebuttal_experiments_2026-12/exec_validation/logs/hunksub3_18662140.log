@@ -1,0 +1,32 @@
+===== hunksub hunksub_3   job 18662140   node node094   Thu Dec 10 01:04:40 CET 2026
+29 issues, 202 variants (0 done), workers=2
+01:05:31 django__django-10999 variants 3, sub F2P pass 0/1
+01:06:14 astropy__astropy-13462 variants 3, sub F2P pass 1/1
+01:06:24 django__django-11141 variants 4, sub F2P pass 2/2
+01:07:00 django__django-12754 variants 3, sub F2P pass 0/1
+01:07:59 django__django-11389 variants 12, sub F2P pass 5/6
+01:08:22 django__django-11612 variants 9, sub F2P pass 2/4
+01:08:47 django__django-13077 variants 3, sub F2P pass 0/1
+01:09:44 django__django-13824 variants 5, sub F2P pass 1/2
+01:09:45 django__django-13667 variants 10, sub F2P pass 3/5
+01:10:39 django__django-15569 variants 3, sub F2P pass 0/1
+01:10:41 django__django-14997 variants 3, sub F2P pass 0/1
+01:11:33 django__django-16910 variants 3, sub F2P pass 0/1
+01:14:03 matplotlib__matplotlib-22734 variants 5, sub F2P pass 1/2
+01:15:32 matplotlib__matplotlib-23049 variants 11, sub F2P pass 4/5
+01:17:05 pydata__xarray-3677 variants 3, sub F2P pass 1/1
+01:18:07 pytest-dev__pytest-7571 variants 7, sub F2P pass 3/3
+01:18:54 pytest-dev__pytest-8365 variants 3, sub F2P pass 0/1
+01:39:04 matplotlib__matplotlib-26479 variants 18, sub F2P pass 8/9
+01:44:16 scikit-learn__scikit-learn-11151 variants 14, sub F2P pass 6/7
+02:14:27 scikit-learn__scikit-learn-11391 variants 8, sub F2P pass 2/4
+02:18:46 scikit-learn__scikit-learn-7760 variants 6, sub F2P pass 0/3
+02:19:11 scikit-learn__scikit-learn-13536 variants 4, sub F2P pass 0/2
+02:19:56 sphinx-doc__sphinx-7910 variants 5, sub F2P pass 2/2
+02:19:59 sphinx-doc__sphinx-7748 variants 9, sub F2P pass 1/4
+02:20:34 sympy__sympy-12171 variants 3, sub F2P pass 0/1
+02:22:58 sympy__sympy-13429 variants 32, sub F2P pass 12/16
+02:23:36 sympy__sympy-16766 variants 3, sub F2P pass 1/1
+02:24:27 sympy__sympy-22934 variants 3, sub F2P pass 1/1
+02:39:00 sympy__sympy-13808 variants 7, sub F2P pass 3/3
+Done Thu Dec 10 02:39:00 CET 2026

@@ -1,0 +1,12 @@
+===== lenient shard 0   job 18662042   node node094   Thu Dec 10 00:43:54 CET 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+SWE-bench Verified ids: 500
+7 tasks to run (0 already done), workers=2
+00:44:48 {"instance_id": "django__django-10997", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 6.3, "error": null}
+00:45:21 {"instance_id": "sympy__sympy-12529", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 2.0, "error": null}
+00:45:53 {"instance_id": "sympy__sympy-13173", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 1.8, "error": null}
+00:46:28 {"instance_id": "sympy__sympy-15678", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 3.5, "error": null}
+00:47:01 {"instance_id": "sympy__sympy-18835", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 2.3, "error": null}
+00:47:36 {"instance_id": "sympy__sympy-23141", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 3.6, "error": null}
+00:59:05 {"instance_id": "sympy__sympy-11870", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 866.8, "error": null}
+Done Thu Dec 10 00:59:05 CET 2026

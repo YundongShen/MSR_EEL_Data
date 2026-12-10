@@ -1,0 +1,12 @@
+===== check seed 42 vs job 17788615   node node070   Wed Dec  9 20:52:25 CET 2026 =====
+SAME  [INFO] Loading dataset from /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/ft_noformat/instances_all_1cdf6f2_oldschema.jsonl
+SAME  [INFO] Dataset stats: {'total_pairs': 250734, 'by_pair_type': {'req_hunk': 9223, 'orig_hunk': 15815, 'req_orig': 218166, 'req_test': 7530}, 'by_tier': {1: 9257, 2: 15781}, 'unique_instances': 2291}
+SAME  [INFO] Splits — train: 207834  val: 20446
+SAME  [INFO] Encoder parameters: 126,720,768
+SAME  [INFO] Loaded Tier-3 hard negatives: 743 instances (applied to req_hunk + orig_hunk)
+SAME  step 50  original loss/lr: 3.3440 5.00e-06   new: 3.3440 5.00e-06
+SAME  step 100  original loss/lr: 2.7889 1.00e-05   new: 2.7889 1.00e-05
+SAME  step 150  original loss/lr: 2.5523 1.50e-05   new: 2.5522 1.50e-05
+SAME  step 200  original loss/lr: 2.4235 2.00e-05   new: 2.4177 2.00e-05
+SAME  step 250  original loss/lr: 2.4708 2.00e-05   new: 2.4785 2.00e-05
+CHECK PASSED Wed Dec  9 20:58:55 CET 2026

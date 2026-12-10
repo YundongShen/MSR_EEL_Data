@@ -1,0 +1,47 @@
+NVIDIA A100-SXM4-80GB, 81920 MiB
+===== Qwen2.5-Coder-32B-Instruct judge_req,judge_full,sc_full Wed Dec  9 22:59:24 CET 2026
+issues 1 candidates 37
+INFO 12-09 23:00:03 config.py:510] This model supports multiple tasks: {'reward', 'generate', 'classify', 'score', 'embed'}. Defaulting to 'generate'.
+INFO 12-09 23:00:03 llm_engine.py:234] Initializing an LLM engine (v0.6.6.post1) with config: model='/proj/test_extender/ICLR/models/Qwen2.5-Coder-32B-Instruct', speculative_config=None, tokenizer='/proj/test_extender/ICLR/models/Qwen2.5-Coder-32B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=12288, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, quantization_param_path=None, device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='xgrammar'), observability_config=ObservabilityConfig(otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=0, served_model_name=/proj/test_extender/ICLR/models/Qwen2.5-Coder-32B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=False, use_async_output_proc=True, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output"],"candidate_compile_sizes":[],"compile_sizes":[],"capture_sizes":[256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"max_capture_size":256}, use_cached_outputs=False, 
+INFO 12-09 23:00:05 selector.py:120] Using Flash Attention backend.
+INFO 12-09 23:00:06 model_runner.py:1094] Starting to load model /proj/test_extender/ICLR/models/Qwen2.5-Coder-32B-Instruct...
+Loading safetensors checkpoint shards:   0% Completed | 0/14 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:   7% Completed | 1/14 [00:03<00:51,  3.98s/it]
+Loading safetensors checkpoint shards:  14% Completed | 2/14 [00:08<00:49,  4.15s/it]
+Loading safetensors checkpoint shards:  21% Completed | 3/14 [00:12<00:45,  4.17s/it]
+Loading safetensors checkpoint shards:  29% Completed | 4/14 [00:16<00:42,  4.21s/it]
+Loading safetensors checkpoint shards:  36% Completed | 5/14 [00:22<00:42,  4.67s/it]
+Loading safetensors checkpoint shards:  43% Completed | 6/14 [00:27<00:38,  4.84s/it]
+Loading safetensors checkpoint shards:  50% Completed | 7/14 [00:32<00:34,  4.99s/it]
+Loading safetensors checkpoint shards:  57% Completed | 8/14 [00:37<00:29,  4.95s/it]
+Loading safetensors checkpoint shards:  64% Completed | 9/14 [00:42<00:25,  5.04s/it]
+Loading safetensors checkpoint shards:  71% Completed | 10/14 [00:48<00:20,  5.10s/it]
+Loading safetensors checkpoint shards:  79% Completed | 11/14 [00:52<00:15,  5.01s/it]
+Loading safetensors checkpoint shards:  86% Completed | 12/14 [00:57<00:10,  5.05s/it]
+Loading safetensors checkpoint shards:  93% Completed | 13/14 [01:02<00:05,  5.04s/it]
+Loading safetensors checkpoint shards: 100% Completed | 14/14 [01:05<00:00,  4.19s/it]
+Loading safetensors checkpoint shards: 100% Completed | 14/14 [01:05<00:00,  4.66s/it]
+
+INFO 12-09 23:01:12 model_runner.py:1099] Loading model weights took 61.0372 GB
+INFO 12-09 23:01:16 worker.py:241] Memory profiling takes 3.63 seconds
+INFO 12-09 23:01:16 worker.py:241] the current vLLM instance can use total_gpu_memory (79.25GiB) x gpu_memory_utilization (0.90) = 71.32GiB
+INFO 12-09 23:01:16 worker.py:241] model weights take 61.04GiB; non_torch_memory takes 0.10GiB; PyTorch activation peak memory takes 2.38GiB; the rest of the memory reserved for KV Cache is 7.82GiB.
+INFO 12-09 23:01:16 gpu_executor.py:76] # GPU blocks: 2001, # CPU blocks: 1024
+INFO 12-09 23:01:16 gpu_executor.py:80] Maximum concurrency for 12288 tokens per request: 2.61x
+INFO 12-09 23:01:19 model_runner.py:1415] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI. If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s]Capturing CUDA graph shapes:   3%|▎         | 1/35 [00:00<00:19,  1.73it/s]Capturing CUDA graph shapes:   6%|▌         | 2/35 [00:01<00:17,  1.85it/s]Capturing CUDA graph shapes:   9%|▊         | 3/35 [00:01<00:16,  1.92it/s]Capturing CUDA graph shapes:  11%|█▏        | 4/35 [00:02<00:15,  1.94it/s]Capturing CUDA graph shapes:  14%|█▍        | 5/35 [00:02<00:15,  1.97it/s]Capturing CUDA graph shapes:  17%|█▋        | 6/35 [00:03<00:14,  1.98it/s]Capturing CUDA graph shapes:  20%|██        | 7/35 [00:03<00:14,  2.00it/s]Capturing CUDA graph shapes:  23%|██▎       | 8/35 [00:04<00:13,  2.00it/s]Capturing CUDA graph shapes:  26%|██▌       | 9/35 [00:04<00:12,  2.01it/s]Capturing CUDA graph shapes:  29%|██▊       | 10/35 [00:05<00:12,  2.02it/s]Capturing CUDA graph shapes:  31%|███▏      | 11/35 [00:05<00:11,  2.03it/s]Capturing CUDA graph shapes:  34%|███▍      | 12/35 [00:06<00:11,  2.04it/s]Capturing CUDA graph shapes:  37%|███▋      | 13/35 [00:06<00:10,  2.04it/s]Capturing CUDA graph shapes:  40%|████      | 14/35 [00:07<00:10,  2.04it/s]Capturing CUDA graph shapes:  43%|████▎     | 15/35 [00:07<00:09,  2.05it/s]Capturing CUDA graph shapes:  46%|████▌     | 16/35 [00:07<00:09,  2.05it/s]Capturing CUDA graph shapes:  49%|████▊     | 17/35 [00:08<00:08,  2.09it/s]Capturing CUDA graph shapes:  51%|█████▏    | 18/35 [00:08<00:08,  2.12it/s]Capturing CUDA graph shapes:  54%|█████▍    | 19/35 [00:09<00:07,  2.14it/s]Capturing CUDA graph shapes:  57%|█████▋    | 20/35 [00:09<00:06,  2.16it/s]Capturing CUDA graph shapes:  60%|██████    | 21/35 [00:10<00:06,  2.14it/s]Capturing CUDA graph shapes:  63%|██████▎   | 22/35 [00:10<00:06,  2.16it/s]Capturing CUDA graph shapes:  66%|██████▌   | 23/35 [00:11<00:05,  2.17it/s]Capturing CUDA graph shapes:  69%|██████▊   | 24/35 [00:11<00:05,  2.17it/s]Capturing CUDA graph shapes:  71%|███████▏  | 25/35 [00:12<00:04,  2.19it/s]Capturing CUDA graph shapes:  74%|███████▍  | 26/35 [00:12<00:04,  2.21it/s]Capturing CUDA graph shapes:  77%|███████▋  | 27/35 [00:13<00:03,  2.18it/s]Capturing CUDA graph shapes:  80%|████████  | 28/35 [00:13<00:03,  2.20it/s]Capturing CUDA graph shapes:  83%|████████▎ | 29/35 [00:13<00:02,  2.22it/s]Capturing CUDA graph shapes:  86%|████████▌ | 30/35 [00:14<00:02,  2.23it/s]Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:14<00:01,  2.21it/s]Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:15<00:01,  2.23it/s]Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:15<00:00,  2.24it/s]Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:16<00:00,  2.23it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:16<00:00,  2.24it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:16<00:00,  2.11it/s]
+INFO 12-09 23:01:35 model_runner.py:1535] Graph capturing finished in 17 secs, took 0.32 GiB
+INFO 12-09 23:01:35 llm_engine.py:431] init engine (profile, create kv cache, warmup model) took 23.04 seconds
+Processed prompts:   0%|          | 0/37 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   3%|▎         | 1/37 [00:04<02:59,  4.99s/it, est. speed input: 200.27 toks/s, output: 0.20 toks/s]Processed prompts: 100%|██████████| 37/37 [00:05<00:00,  7.33it/s, est. speed input: 6721.59 toks/s, output: 7.33 toks/s]
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/strong_baselines/llm_scorers.py", line 302, in <module>
+[rank0]:     main()
+[rank0]:   File "/proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/strong_baselines/llm_scorers.py", line 293, in main
+[rank0]:     print(f"[{name}] {C.fmt(m)} | {meta['seconds']}s | prompt tokens median {meta['prompt_tokens_median_first200']}"
+[rank0]:                       ^^^^^^^^
+[rank0]:   File "/proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/strong_baselines/common.py", line 151, in fmt
+[rank0]:     return f"n={m['n']} nDCG@k={m['ndcg_k']:.4f} T1-Recall={m['t1_recall']:.4f} T2-Recall={m['t2_recall']:.4f} PSR={m['psr']:.4f}"
+[rank0]:                                                            ^^^^^^^^^^^^^^^^^^^^
+[rank0]: TypeError: unsupported format string passed to NoneType.__format__
+[rank0]:[W1209 23:01:41.807863402 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+Done Wed Dec  9 23:01:43 CET 2026

@@ -1,0 +1,26 @@
+===== job 18661461 node node094 Wed Dec  9 22:17:55 CET 2026
+wrote 82 issues to /proj/test_extender/ICLR/EditBoundaryDetection/generalization_rebuild/strong_baselines/cands_test.jsonl
+issues 82 candidates 4012
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+/home/x_yushe/eel_rerun/evaluate.py:69: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(ckpt_path, map_location=device)
+22:18:13 [INFO] Loaded encoder from /proj/test_extender/ICLR/EditBoundaryDetection/checkpoints_submit/m2_new_1cdf6f2/best.pt
+EEL n=82 nDCG@k=0.8066 T1-Recall=0.7622 T2-Recall=0.7962 PSR=0.8780 | CHECK vs paper EEL row: PASSED
+22:27:27 [INFO] Loaded encoder from /home/x_yushe/eel_rerun/checkpoints/exp2_req_only/best.pt
+REQ-only n=82 nDCG@k=0.6502 T1-Recall=0.5557 T2-Recall=0.7232 PSR=0.8293
+22:36:37 [INFO] Loading cross-encoder: /proj/test_extender/ICLR/EditBoundaryDetection/checkpoints_submit/ce_trained/new_with_cross
+Cross-Encoder n=82 nDCG@k=0.7063 T1-Recall=0.6902 T2-Recall=0.6980 PSR=0.8171
+BM25 n=82 nDCG@k=0.2795 T1-Recall=0.2298 T2-Recall=0.3612 PSR=0.2073
+22:39:30 [INFO] Loading tokenizer and model: microsoft/codebert-base
+codebert-base n=82 nDCG@k=0.1176 T1-Recall=0.1502 T2-Recall=0.1737 PSR=0.2927
+22:42:23 [INFO] Loading tokenizer and model: microsoft/graphcodebert-base
+Some weights of RobertaModel were not initialized from the model checkpoint at microsoft/graphcodebert-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+graphcodebert-base n=82 nDCG@k=0.1296 T1-Recall=0.1328 T2-Recall=0.1711 PSR=0.4024
+22:45:17 [INFO] Loading tokenizer and model: microsoft/unixcoder-base
+unixcoder-base n=82 nDCG@k=0.3484 T1-Recall=0.3728 T2-Recall=0.3473 PSR=0.2805
+22:47:59 [INFO] Loading bi-encoder: Salesforce/codet5p-110m-embedding
+CodeT5+ n=82 nDCG@k=0.3978 T1-Recall=0.4161 T2-Recall=0.3994 PSR=0.2561
+CodeSage REQ-HUNK n=82 nDCG@k=0.4227 T1-Recall=0.4222 T2-Recall=0.4409 PSR=0.1829
+CodeSage multi-view (untrained) n=82 nDCG@k=0.5422 T1-Recall=0.5020 T2-Recall=0.5867 PSR=0.2195
+Done Wed Dec  9 22:59:17 CET 2026

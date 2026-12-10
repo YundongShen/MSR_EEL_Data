@@ -1,0 +1,12 @@
+===== job 18661656 node node082 modes quatrain pilot 1 Wed Dec  9 23:12:00 CET 2026
+===== quatrain Wed Dec  9 23:12:00 CET 2026
+23:12:05 train: 60 issues, retained 217, Tier-3 27, issues with Tier-3 21
+23:12:06 val: 30 issues, retained 84, Tier-3 12, issues with Tier-3 8
+You are using the default legacy behaviour of the <class 'transformers.models.t5.tokenization_t5.T5Tokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+23:12:27   described 48/381: 'Hide pixel from world to pixel .'
+23:12:35 quatrain: train 895 (positives 217), val 348
+23:12:36 quatrain epoch 1 val_auc 0.5106
+23:12:36 quatrain epoch 2 val_auc 0.5159
+23:12:36 [quatrain_pilot] TEST n=3 nDCG@k=0.2263 T1-Recall=0.4000 T2-Recall=0.1250 PSR=0.0000
+23:12:36 meta {"best_epoch": 2, "best_val_auc": 0.5158730158730159, "seconds": 29}
+Done Wed Dec  9 23:12:37 CET 2026

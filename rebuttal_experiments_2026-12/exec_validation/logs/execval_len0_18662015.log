@@ -1,0 +1,12 @@
+===== lenient shard 0   job 18662015   node node094   Thu Dec 10 00:37:28 CET 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating test split:   0%|          | 0/500 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 500/500 [00:00<00:00, 4622.63 examples/s]Generating test split: 100%|██████████| 500/500 [00:00<00:00, 4037.78 examples/s]
+SWE-bench Verified ids: 500
+7 tasks to run (0 already done), workers=2
+00:38:24 {"instance_id": "django__django-10997", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 6.0, "error": null}
+00:38:58 {"instance_id": "sympy__sympy-12529", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 1.8, "error": null}
+00:39:30 {"instance_id": "sympy__sympy-13173", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 1.8, "error": null}
+00:40:05 {"instance_id": "sympy__sympy-15678", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 3.8, "error": null}
+00:40:40 {"instance_id": "sympy__sympy-18835", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 3.2, "error": null}
+00:41:16 {"instance_id": "sympy__sympy-23141", "applied": true, "f2p_all_pass": false, "resolved": false, "test_s": 4.8, "error": null}
+[2026-12-10T00:43:41.759] error: *** JOB 18662015 ON node094 CANCELLED AT 2026-12-10T00:43:41 DUE to SIGNAL Terminated ***

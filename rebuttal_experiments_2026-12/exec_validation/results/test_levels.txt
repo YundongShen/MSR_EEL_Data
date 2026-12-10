@@ -1,0 +1,16 @@
+test issues 229, environment problem 24 -> denominator 205 (strict patch non-empty: 173; lenient runs present: sep 13, lx 48)
+L0  resolved, strict patch (official)         42/205 = 20.5% | over non-empty strict patches: 42/173 = 24.3%
+L1a resolved, separators removed              42/205 = 20.5%
+L1b resolved, lenient extraction              46/205 = 22.4%
+L1c resolved, strict or lenient (upper bound) 46/205 = 22.4%
+L2  all FAIL_TO_PASS pass                     53/205 = 25.9%
+L3  >=1 FAIL_TO_PASS passes                   63/205 = 30.7%
+L4  L2 or reference-API-only failures         56/205 = 27.3%
+test level (best variant, issues with a run): FAIL_TO_PASS tests passing 264/576 = 45.8% | PASS_TO_PASS tests still passing 20836/22167 = 94.0%
+SWE-bench Verified subset (44 issues): L0 13/44 = 29.5% | L1c 16/44 = 36.4% | L2 17/44 = 38.6% | L3 20/44 = 45.5%
+
+newly resolved by a lenient variant: ['django__django-15103', 'django__django-15814', 'pydata__xarray-2905', 'scikit-learn__scikit-learn-13536']
+L4 additions (issue: API names the tests call that only the reference patch adds):
+  scikit-learn__scikit-learn-13910 ['batch_size']
+  scikit-learn__scikit-learn-9274 ['max_fun']
+  sympy__sympy-18033 ['perm_cyclic']
